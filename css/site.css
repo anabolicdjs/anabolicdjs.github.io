@@ -360,3 +360,36 @@ footer p { margin: 0; color: var(--label); font-size: 13.5px; }
   .booth .flow { display: none; }
   * { transition: none !important; }
 }
+
+/* ---------- settings: the UTILITY rows, each with its choices as keys ---------- */
+
+.setlist { margin-top: 112px; }
+.setlist h3 { font-size: clamp(26px, 3.2vw, 34px); }
+.setlist table { width: 100%; margin-top: 36px; border-collapse: collapse; }
+.setlist tr { border-top: 1px solid var(--line-soft); }
+.setlist tr.group { border-top: 0; }
+.setlist tr.group th { padding: 36px 0 10px; text-align: left; }
+.setlist tr.group .label { color: var(--blue-hi); }
+.setlist th[scope="row"] {
+  width: 15em; padding: 16px 24px 16px 0; text-align: left; vertical-align: top;
+  font: 600 14px/1.5 var(--mono); letter-spacing: .04em; color: var(--text); white-space: nowrap;
+}
+.setlist td { padding: 12px 24px 12px 0; vertical-align: top; }
+.setlist td:last-child { padding-right: 0; }
+.setlist .keys { margin: 0; gap: 6px; }
+.setlist .keys button { padding: 7px 10px; font-size: 10.5px; }
+.setlist .keys button[data-stock]::after { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 0 1px 7px; border-radius: 50%; background: currentColor; opacity: .5; vertical-align: middle; }
+.setlist .what { width: 46%; color: var(--muted); }
+.setlist .what p { margin: 4px 0 0; }
+.setlist .what b { font: 600 11.5px/1 var(--mono); letter-spacing: .06em; color: var(--label); margin-right: 6px; }
+.setlist.live .what p { display: none; margin: 0; padding-top: 4px; }
+.setlist.live .what p.on { display: block; animation: settle .25s ease; }
+.setlist.live .what b { display: none; }
+@keyframes settle { from { opacity: 0; translate: 0 3px; } }
+
+@media (max-width: 860px) {
+  .setlist table, .setlist tbody, .setlist tr, .setlist th, .setlist td { display: block; width: auto; }
+  .setlist th[scope="row"] { padding: 18px 0 8px; white-space: normal; }
+  .setlist td { padding: 0 0 6px; }
+  .setlist .what { width: auto; padding-bottom: 16px; }
+}

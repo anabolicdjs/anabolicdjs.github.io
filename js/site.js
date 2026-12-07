@@ -509,3 +509,23 @@
   pauser();
   wake();
 })();
+
+// ---------- settings: a key per choice, the line below says what it does ----------
+(function () {
+  var list = document.querySelector('.setlist');
+  if (!list) {
+    return;
+  }
+  list.classList.add('live');
+  list.querySelectorAll('.keys').forEach(function (keys) {
+    var row = keys.closest('tr');
+    keys.addEventListener('click', function (e) {
+      var btn = e.target.closest('button');
+      if (!btn) {
+        return;
+      }
+      keys.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      row.querySelectorAll('.what p').forEach(function (p) { p.classList.toggle('on', p.dataset.v === btn.dataset.v); });
+    });
+  });
+})();
