@@ -1,7 +1,8 @@
 # nexus-deluxe-site
 
-The website for Nexus Deluxe, custom firmware for the CDJ-2000NXS. For now a coming soon page
-with the features.
+The website for Nexus Deluxe, custom firmware for the CDJ-2000NXS, and Nexus Uplink, a small box
+that brings streaming to every CDJ on the LINK network. For now a coming soon page with the
+features of both.
 
 Plain static HTML, CSS and JavaScript: no build step, no framework, no fonts or scripts from
 anywhere else. To work on it, serve the folder:
@@ -46,6 +47,8 @@ When a domain is chosen:
 | `css/site.css` | all styling |
 | `js/site.js` | the moving waveform and wave lines in the hero, the segment displays, reveals and the screen switches |
 | `img/` | the logo and mark from `nexus-deluxe/docs/brand`, favicons and manifest icons, the social card `og.png` |
+| `img/nexus-uplink-dark.svg` | the Uplink wordmark: the Deluxe logo with UPLINK in the same letterforms |
+| `img/nexus-uplink-box.svg` | the Uplink box, drawn; the booth under the Uplink features is inline in `index.html` |
 | `site.webmanifest` | name, icons and theme colour for browsers and home screens |
 | `img/screens/` | deck screens from the emulator |
 | `tools/cachebust.py` | run by the deploy: adds `?v=<hash>` to every css, js and image link, so a change shows without a hard refresh |
@@ -57,8 +60,9 @@ and shows everything at once.
 
 ## Search and sharing
 
-The title, description, Open Graph and Twitter card tags and the JSON-LD (`WebSite` and
-`SoftwareApplication`) are in the head of `index.html`. Keep them in step with the features
+The title, description, Open Graph and Twitter card tags and the JSON-LD (`WebSite`, a
+`SoftwareApplication` for Nexus Deluxe and a `Product` for Nexus Uplink) are in the head of
+`index.html`. Keep them in step with the features
 and keep the page free of anything that reads as official or endorsed by Pioneer DJ or
 AlphaTheta. The social card `img/og.png` (1200 by 630) is rendered from `img/og-source.html`:
 

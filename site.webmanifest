@@ -1,7 +1,7 @@
 {
   "name": "Nexus Deluxe",
   "short_name": "Nexus Deluxe",
-  "description": "Custom firmware for the CDJ-2000NXS.",
+  "description": "Custom firmware for the CDJ-2000NXS and streaming for every CDJ.",
   "start_url": "./",
   "display": "browser",
   "background_color": "#050506",

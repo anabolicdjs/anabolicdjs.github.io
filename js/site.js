@@ -1,4 +1,4 @@
-// Nexus Deluxe site: the moving waveform, the wave lines, the segment display, reveals and the screen switches.
+// Nexus site: the moving waveform, the wave lines, the segment display, reveals and the screen switches.
 (function () {
   'use strict';
 
@@ -417,7 +417,9 @@
   // ---------- a small waveform that plays in beside each section's label ----------
 
   function kickerWave(k) {
-    var r = rng(k.textContent.length * 97 + 7), bars = 72, svg = document.createElementNS(NS, 'svg');
+    var seed = 7;
+    for (var c = 0; c < k.textContent.length; c++) { seed = seed * 31 + k.textContent.charCodeAt(c) | 0; }
+    var r = rng(seed), bars = 72, svg = document.createElementNS(NS, 'svg');
     svg.setAttribute('viewBox', '0 0 ' + bars * 4 + ' 20');
     svg.setAttribute('preserveAspectRatio', 'none');
     svg.setAttribute('class', 'kwave');
@@ -467,6 +469,7 @@
       btn.setAttribute('aria-pressed', String(paused));
       btn.textContent = paused ? 'Play' : 'Pause';
       hero.classList.toggle('paused', paused);
+      document.documentElement.classList.toggle('paused', paused);
       if (paused) { settle(); } else { wake(); }
     });
     // the spinning ring rests while the hero is out of sight

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CDJ-2000NXS custom firmware with FLAC, stems and RGB waveforms | Nexus Deluxe</title>
-<meta name="description" content="Custom firmware for the CDJ-2000NXS: FLAC up to 24 bit, stems on the needle strip, RGB and 3BAND waveforms, beat jump, loop mode and more. Coming soon.">
+<title>CDJ-2000NXS custom firmware and streaming for every CDJ | Nexus Deluxe and Nexus Uplink</title>
+<meta name="description" content="Nexus Deluxe brings stems, FLAC up to 24 bit and RGB waveforms to the CDJ-2000NXS. Nexus Uplink puts SoundCloud and YouTube on every CDJ on the link. Coming soon.">
 <meta name="theme-color" content="#050506">
 <meta name="color-scheme" content="dark">
 <!-- The site's address: here, in og:url, og:image, twitter:image, the JSON-LD, robots.txt and sitemap.xml (see README) -->
@@ -13,25 +13,26 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nexus Deluxe">
 <meta property="og:locale" content="en">
-<meta property="og:title" content="Nexus Deluxe: custom firmware for the CDJ-2000NXS">
-<meta property="og:description" content="FLAC up to 24 bit, stems on the needle strip, RGB and 3BAND waveforms, beat jump and loop mode for the CDJ-2000NXS. Coming soon.">
+<meta property="og:title" content="Nexus Deluxe and Nexus Uplink: custom firmware for the CDJ-2000NXS, streaming for every CDJ">
+<meta property="og:description" content="Stems, FLAC and RGB waveforms on the CDJ-2000NXS. SoundCloud and YouTube for every CDJ on the link. Coming soon.">
 <meta property="og:url" content="https://asmgecko.github.io/nexus-deluxe-site/">
 <meta property="og:image" content="https://asmgecko.github.io/nexus-deluxe-site/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Nexus Deluxe logo next to a CDJ-2000NXS screen with an RGB waveform.">
+<meta property="og:image:alt" content="The Nexus Deluxe logo over a CDJ-2000NXS screen with an RGB waveform, next to the Nexus Uplink logo over a small black box with three LINK ports and a blue light.">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nexus Deluxe: custom firmware for the CDJ-2000NXS">
-<meta name="twitter:description" content="FLAC up to 24 bit, stems on the needle strip, RGB and 3BAND waveforms, beat jump and loop mode for the CDJ-2000NXS. Coming soon.">
+<meta name="twitter:title" content="Nexus Deluxe and Nexus Uplink: custom firmware for the CDJ-2000NXS, streaming for every CDJ">
+<meta name="twitter:description" content="Stems, FLAC and RGB waveforms on the CDJ-2000NXS. SoundCloud and YouTube for every CDJ on the link. Coming soon.">
 <meta name="twitter:image" content="https://asmgecko.github.io/nexus-deluxe-site/img/og.png">
-<meta name="twitter:image:alt" content="The Nexus Deluxe logo next to a CDJ-2000NXS screen with an RGB waveform.">
+<meta name="twitter:image:alt" content="The Nexus Deluxe logo over a CDJ-2000NXS screen with an RGB waveform, next to the Nexus Uplink logo over a small black box with three LINK ports and a blue light.">
 
 <link rel="icon" href="img/nexus-deluxe-mark-dark.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="img/nexus-deluxe-dark.svg" as="image" type="image/svg+xml">
+<link rel="preload" href="img/nexus-uplink-dark.svg" as="image" type="image/svg+xml">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/site.js" defer></script>
 
@@ -48,9 +49,10 @@
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://asmgecko.github.io/nexus-deluxe-site/#deluxe",
       "name": "Nexus Deluxe",
-      "description": "Custom firmware for the CDJ-2000NXS with FLAC up to 24 bit, stems on the needle strip, RGB and 3BAND waveforms, beat jump, loop mode and gated hot cues.",
-      "url": "https://asmgecko.github.io/nexus-deluxe-site/",
+      "description": "Custom firmware for the CDJ-2000NXS with stems on the needle strip, FLAC up to 24 bit, RGB and 3BAND waveforms, beat jump, loop mode and gated hot cues. Coming soon.",
+      "url": "https://asmgecko.github.io/nexus-deluxe-site/#deluxe",
       "image": "https://asmgecko.github.io/nexus-deluxe-site/img/og.png",
       "screenshot": "https://asmgecko.github.io/nexus-deluxe-site/img/screens/hero.png",
       "applicationCategory": "MultimediaApplication",
@@ -59,6 +61,15 @@
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
       "isPartOf": { "@id": "https://asmgecko.github.io/nexus-deluxe-site/#website" }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://asmgecko.github.io/nexus-deluxe-site/#uplink",
+      "name": "Nexus Uplink",
+      "description": "A small box for the LINK network that brings SoundCloud and YouTube to every CDJ, on stock firmware. Search from the deck, or play your own crate offline. Coming soon.",
+      "url": "https://asmgecko.github.io/nexus-deluxe-site/#uplink",
+      "image": "https://asmgecko.github.io/nexus-deluxe-site/img/og.png",
+      "category": "DJ equipment"
     }
   ]
 }
@@ -69,13 +80,14 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Nexus Deluxe, back to the top">
+    <a class="brand" href="#top" aria-label="Nexus, back to the top">
       <img src="img/nexus-deluxe-mark-dark.svg" alt="" width="28" height="28">
-      <span>NEXUS <b>DELUXE</b></span>
+      <span>NEXUS</span>
     </a>
-    <nav aria-label="Sections">
+    <nav aria-label="Products">
       <ul>
-        <li><a href="#features">Features</a></li>
+        <li><a href="#deluxe">Deluxe</a></li>
+        <li><a href="#uplink">Uplink</a></li>
       </ul>
     </nav>
   </div>
@@ -85,9 +97,11 @@
 
 <div class="hero" id="top">
   <div class="wrap hero-head">
-    <h1><img src="img/nexus-deluxe-dark.svg" alt="Nexus Deluxe" width="888" height="323" fetchpriority="high"><span class="sr-only">: custom firmware for the CDJ-2000NXS</span></h1>
+    <h1 class="duo">
+      <a href="#deluxe"><img src="img/nexus-deluxe-dark.svg" alt="Nexus Deluxe" width="888" height="323" fetchpriority="high"><span class="sr-only">: </span><span class="lead">Custom firmware for the <span class="nowrap">CDJ-2000NXS</span></span></a>
+      <a href="#uplink"><img src="img/nexus-uplink-dark.svg" alt="Nexus Uplink" width="888" height="323" fetchpriority="high"><span class="sr-only">: </span><span class="lead">Streaming for every CDJ</span></a>
+    </h1>
     <p class="soon" data-seg="COMING SOON">Coming soon</p>
-    <p class="lead" aria-hidden="true">Custom firmware for the <span class="nowrap">CDJ-2000NXS</span></p>
   </div>
 
   <div class="band">
@@ -101,19 +115,22 @@
     </div>
   </div>
 
-  <div class="wrap">
-    <figure class="screen hero-deck">
+  <div class="wrap duo shots">
+    <figure class="screen">
       <div class="bezel"><div class="glass">
         <img src="img/screens/hero.png" width="480" height="255" alt="A CDJ-2000NXS screen running Nexus Deluxe: a track playing with an RGB waveform across the full width, the playhead a quarter in from the left, beat numbers above the waveform and the BPM at 120.19, on the black theme.">
       </div></div>
     </figure>
+    <figure class="unit">
+      <img src="img/nexus-uplink-box.svg" width="560" height="224" alt="Nexus Uplink: a small black box with three LINK ports, a USB port, a USB-C port and a blue status light, with NEXUS UPLINK on its lid.">
+    </figure>
   </div>
 </div>
 
-<section id="features" aria-labelledby="features-title">
+<section id="deluxe" aria-labelledby="deluxe-title">
   <div class="wrap">
-    <div class="kicker"><span class="label">Features</span></div>
-    <h2 id="features-title">Unleash your CDJ-2000NXS</h2>
+    <div class="kicker"><span class="label">Nexus Deluxe</span></div>
+    <h2 id="deluxe-title">Unleash your CDJ-2000NXS</h2>
     <p class="intro">Switch on what you want in the UTILITY menu, the rest stays stock.</p>
 
     <div class="spots">
@@ -235,12 +252,36 @@
   </div>
 </section>
 
+<section id="uplink" aria-labelledby="uplink-title">
+  <div class="wrap">
+    <div class="kicker"><span class="label">Nexus Uplink</span></div>
+    <h2 id="uplink-title">SoundCloud and YouTube on your CDJ</h2>
+    <p class="intro">A small box you plug into the LINK network.</p>
+
+    <div class="spots">
+      <article class="spot" aria-labelledby="uplink-title">
+        <figure class="booth">
+          <svg viewBox="0 0 520 340" role="img" aria-label="Two CDJs and a mixer seen from above, each wired to the Nexus Uplink box, with a phone plugged into the box."><defs><g id="cdj"><rect width="150" height="210" rx="8" fill="#0d0e10" stroke="#2a2d33"/><rect x="18" y="14" width="114" height="40" rx="2" fill="#06090b" stroke="#24272d"/><path d="M24 30.4v7.2M28.5 29.7v8.6M33 31v6M37.5 30.6v6.8M42 26.1v15.8M46.5 31v6M51 27v14M55.5 30.1v7.8M60 25.5v17M64.5 30.9v6.2M69 30.2v7.6M73.5 31.2v5.6M78 21.5v25M82.5 28.2v11.6M87 29.7v8.6M91.5 29.8v8.4M96 21.3v25.4M100.5 24.2v19.6M105 28v12M109.5 29.9v8.2M114 30.1v7.8M118.5 31.8v4.4M123 29.7v8.6" stroke="#2090b8" stroke-width="2"/><circle cx="80" cy="132" r="52" fill="#0a0b0d" stroke="#3a3e46" stroke-width="1.5"/><circle cx="80" cy="132" r="40" fill="none" stroke="#1d1f24"/><circle cx="80" cy="132" r="13" fill="#121316" stroke="#2a2d33"/><circle cx="16" cy="170" r="7" fill="none" stroke="#3a3e46"/><circle cx="16" cy="192" r="7" fill="none" stroke="#3a3e46"/><path d="M141 90v90" stroke="#030304" stroke-width="3"/><rect x="135" y="128" width="12" height="6" rx="1" fill="#2a2d33"/></g><filter id="booth-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter></defs><use href="#cdj" x="20" y="120"/><use href="#cdj" x="350" y="120"/><g transform="translate(200 120)"><rect width="120" height="210" rx="8" fill="#0d0e10" stroke="#2a2d33"/><g fill="#121316" stroke="#3a3e46"><circle cx="21" cy="22" r="6"/><circle cx="21" cy="44" r="6"/><circle cx="21" cy="66" r="6"/><circle cx="21" cy="88" r="6"/><circle cx="47" cy="22" r="6"/><circle cx="47" cy="44" r="6"/><circle cx="47" cy="66" r="6"/><circle cx="47" cy="88" r="6"/><circle cx="73" cy="22" r="6"/><circle cx="73" cy="44" r="6"/><circle cx="73" cy="66" r="6"/><circle cx="73" cy="88" r="6"/><circle cx="99" cy="22" r="6"/><circle cx="99" cy="44" r="6"/><circle cx="99" cy="66" r="6"/><circle cx="99" cy="88" r="6"/></g><path d="M21 112v56M47 112v56M73 112v56M99 112v56M36 190h48" stroke="#030304" stroke-width="3"/><g fill="#2a2d33"><rect x="15" y="120" width="12" height="6" rx="1"/><rect x="41" y="116" width="12" height="6" rx="1"/><rect x="67" y="150" width="12" height="6" rx="1"/><rect x="93" y="124" width="12" height="6" rx="1"/><rect x="56" y="185" width="8" height="13" rx="1"/></g></g><path d="M298 57h16q8 0 8 8v13q0 8 8 8h11q8 0 8-6" fill="none" stroke="#3a3e46" stroke-width="2"/><path d="M240 72v14q0 8-8 8H108q-8 0-8 8v18M260 72v48M280 72v14q0 8 8 8h134q8 0 8 8v18" fill="none" stroke="#2090b8" stroke-opacity=".2" stroke-width="7"/><path d="M240 72v14q0 8-8 8H108q-8 0-8 8v18M260 72v48M280 72v14q0 8 8 8h134q8 0 8 8v18" fill="none" stroke="#2090b8" stroke-width="2"/><path class="flow" d="M240 72v14q0 8-8 8H108q-8 0-8 8v18M260 72v48M280 72v14q0 8 8 8h134q8 0 8 8v18" fill="none" stroke="#bdeeff" stroke-width="2" stroke-linecap="round"/><rect x="222" y="42" width="76" height="30" rx="4" fill="#121316" stroke="#3a3e46" stroke-width="1.5"/><circle cx="286" cy="51" r="5" fill="#3fb6e3" filter="url(#booth-glow)"/><circle cx="286" cy="51" r="2.6" fill="#bdeeff"/><rect x="336" y="34" width="26" height="46" rx="5" fill="#0b0c0e" stroke="#3a3e46" stroke-width="1.5"/><rect x="339.5" y="39" width="19" height="33" rx="2" fill="#0a1216"/><path d="M345.1 25.4a6 6 0 0 1 7.8 0M341.9 21.6a11 11 0 0 1 14.2 0M338.7 17.7a16 16 0 0 1 20.6 0" fill="none" stroke="#3fb6e3" stroke-opacity=".75" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </figure>
+        <ul class="feats">
+          <li>Every CDJ on the link</li>
+          <li>Stock firmware, no mod</li>
+          <li>Search from the deck</li>
+          <li>Your crate, offline</li>
+          <li>Online through your phone or wifi</li>
+          <li>Its own LINK switch</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer>
   <div class="wrap">
     <img src="img/nexus-deluxe-mark-dark.svg" alt="" width="32" height="32" loading="lazy">
-    <p>Not affiliated with Pioneer DJ or AlphaTheta. Pioneer DJ, CDJ and rekordbox are trademarks of their owners.</p>
+    <p>Nexus Deluxe and Nexus Uplink are independent projects, not made, endorsed or supported by Pioneer DJ, AlphaTheta, SoundCloud or YouTube. Pioneer DJ, CDJ, rekordbox, SoundCloud and YouTube are trademarks of their owners.</p>
   </div>
 </footer>
 </body>
