@@ -205,7 +205,7 @@ code, kbd {
 @media (min-width: 981px) {
   .spot .glass img { image-rendering: pixelated; }
   .spot .glass { width: 480px; }
-  .specs { width: 480px; }
+  .specs, .scope, .folders { width: 480px; }
   .shots .glass { width: 480px; margin-inline: auto; }
   .shots .glass img { image-rendering: pixelated; }
   .shots .screen { width: max-content; }
@@ -249,18 +249,18 @@ h3 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; font-
 .spots { margin-top: 56px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 88px; }
 .spot { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 64px; align-items: center; }
 .spot:nth-child(even) { grid-template-columns: minmax(0, 1fr) max-content; }
-.spot:nth-child(even) .screen, .spot:nth-child(even) .specs { order: 2; }
+.spot:nth-child(even) .screen, .spot:nth-child(even) .specs, .spot:nth-child(even) .scope, .spot:nth-child(even) .folders { order: 2; }
 .spot p { color: var(--muted); margin: 14px 0 0; }
 .spot.solo { grid-template-columns: max-content; justify-content: center; }
+/* three cards that are text only, side by side */
+.spot.trio { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; align-items: start; }
 .points { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 12px; color: var(--muted); }
-/* the booth: the box wired to two decks and a mixer, data running down the LINK cables */
+/* the booth: the box wired to two decks, data running down the LINK cables */
 .booth { margin: 0; width: 520px; }
 .booth svg { width: 100%; height: auto; }
 .booth .flow { stroke-dasharray: 3 21; animation: flow 1.4s linear infinite; }
 @keyframes flow { to { stroke-dashoffset: -24; } }
 .paused .booth .flow { animation-play-state: paused; }
-.feats { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-soft); }
-.feats li { padding: 15px 0; border-bottom: 1px solid var(--line-soft); font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
 .points h4 { margin: 0 0 2px; font-size: 15.5px; font-weight: 650; color: var(--text); letter-spacing: 0; }
 
 /* the deck's own lit buttons, as a row of choices under a screen */
@@ -287,6 +287,22 @@ h3 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; font-
 .specs .lcd { height: 40px; }
 .specs .lcd .seg { height: 36px; }
 .specs .label { display: block; margin-top: 10px; }
+.specs.stack { grid-template-columns: 1fr; }
+
+/* drawn panels in the Uplink cards: an analysed waveform, the folders in the deck's browse list */
+.scope, .folders { margin: 0; background: var(--bg-2); border: 1px solid var(--line-soft); border-radius: 12px; overflow: hidden; }
+.scope svg { width: 100%; height: auto; }
+.folders .label { display: block; padding: 16px 22px 12px; }
+.folders ul { list-style: none; margin: 0; padding: 0; }
+.folders li {
+  display: flex; align-items: center; gap: 12px; padding: 9px 22px;
+  border-top: 1px solid var(--line-soft); font: 15px/1.5 var(--mono); color: var(--muted);
+}
+.folders li::before {
+  content: ""; flex: none; width: 18px; height: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 14'%3E%3Cpath d='M1 2.5q0-1.5 1.5-1.5h4l2 2h7q1.5 0 1.5 1.5v7q0 1.5-1.5 1.5h-13q-1.5 0-1.5-1.5z' fill='none' stroke='%233fb6e3' stroke-width='1.4'/%3E%3C/svg%3E") no-repeat;
+}
+.folders li:first-child { color: #fff; background: linear-gradient(#11303d, #0b1f28); }
 
 /* ---------- footer ---------- */
 
@@ -311,9 +327,10 @@ footer p { margin: 0; color: var(--label); font-size: 13.5px; }
 /* ---------- small screens ---------- */
 
 @media (max-width: 980px) {
-  .spot, .spot:nth-child(even), .spot.solo { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .spot .screen, .specs, .booth { width: 100%; max-width: 640px; }
-  .spot:nth-child(even) .screen, .spot:nth-child(even) .specs { order: 0; }
+  .spot, .spot:nth-child(even), .spot.solo, .spot.trio { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .spot.trio { gap: 44px; }
+  .spot .screen, .specs, .scope, .folders, .booth { width: 100%; max-width: 640px; }
+  .spot:nth-child(even) .screen, .spot:nth-child(even) .specs, .spot:nth-child(even) .scope, .spot:nth-child(even) .folders { order: 0; }
 }
 
 @media (max-width: 720px) {

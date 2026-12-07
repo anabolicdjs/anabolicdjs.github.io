@@ -48,7 +48,7 @@ When a domain is chosen:
 | `js/site.js` | the moving waveform and wave lines in the hero, the segment displays, reveals and the screen switches |
 | `img/` | the logo and mark from `nexus-deluxe/docs/brand`, favicons and manifest icons, the social card `og.png` |
 | `img/nexus-uplink-dark.svg` | the Uplink wordmark: the Deluxe logo with UPLINK in the same letterforms |
-| `img/nexus-uplink-box.svg` | the Uplink box, drawn; the booth under the Uplink features is inline in `index.html` |
+| `img/nexus-uplink-box.svg` | the Uplink box, drawn; the booth at the top of the Uplink section is inline in `index.html` |
 | `site.webmanifest` | name, icons and theme colour for browsers and home screens |
 | `img/screens/` | deck screens from the emulator |
 | `tools/cachebust.py` | run by the deploy: adds `?v=<hash>` to every css, js and image link, so a change shows without a hard refresh |
