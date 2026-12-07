@@ -48,6 +48,7 @@ When a domain is chosen:
 | `img/` | the logo and mark from `nexus-deluxe/docs/brand`, favicons and manifest icons, the social card `og.png` |
 | `site.webmanifest` | name, icons and theme colour for browsers and home screens |
 | `img/screens/` | deck screens from the emulator |
+| `tools/cachebust.py` | run by the deploy: adds `?v=<hash>` to every css, js and image link, so a change shows without a hard refresh |
 
 The hero waveform is drawn in the browser from a made-up track, so it is no recording of
 anyone's music. Animations stop while the tab is hidden or the part is off screen, and the Pause key under
