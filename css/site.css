@@ -244,7 +244,7 @@ h3 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; font-
 .spots { margin-top: 56px; display: grid; gap: 88px; }
 .spot { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 64px; align-items: center; }
 .spot:nth-child(even) { grid-template-columns: minmax(0, 1fr) max-content; }
-.spot:nth-child(even) .screen { order: 2; }
+.spot:nth-child(even) .screen, .spot:nth-child(even) .specs { order: 2; }
 .spot p { color: var(--muted); margin: 14px 0 0; }
 .points { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 12px; color: var(--muted); }
 .points h4 { margin: 0 0 2px; font-size: 15.5px; font-weight: 650; color: var(--text); letter-spacing: 0; }
@@ -299,7 +299,7 @@ footer p { margin: 0; color: var(--label); font-size: 13.5px; }
 @media (max-width: 980px) {
   .spot, .spot:nth-child(even) { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .spot .screen, .specs { width: 100%; max-width: 640px; }
-  .spot:nth-child(even) .screen { order: 0; }
+  .spot:nth-child(even) .screen, .spot:nth-child(even) .specs { order: 0; }
 }
 
 @media (max-width: 720px) {
