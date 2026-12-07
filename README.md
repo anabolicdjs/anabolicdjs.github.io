@@ -1,0 +1,89 @@
+# nexus-deluxe-site
+
+The website for Nexus Deluxe, custom firmware for the CDJ-2000NXS. For now a coming soon page
+with the features.
+
+Plain static HTML, CSS and JavaScript: no build step, no framework, no fonts or scripts from
+anywhere else. To work on it, serve the folder:
+
+```bash
+python3 -m http.server 8000
+```
+
+and open http://localhost:8000.
+
+## Deploying
+
+`.github/workflows/pages.yml` publishes the repository root to GitHub Pages on every push to
+`master`. In the repository's settings on GitHub, set Pages > Build and deployment > Source to
+GitHub Actions once.
+
+The site then lives at `https://<owner>.github.io/<repo>/`. For now the page assumes
+`https://asmgecko.github.io/nexus-deluxe-site/`. That address must change once the domain or
+the repository is final. It sits in `index.html` (canonical, `og:url`, `og:image`,
+`twitter:image` and the JSON-LD), `robots.txt` and `sitemap.xml`, so replace it in one go:
+
+```bash
+grep -rl 'asmgecko.github.io/nexus-deluxe-site' . --exclude-dir=.git \
+  | xargs sed -i '' 's#https://asmgecko.github.io/nexus-deluxe-site/#https://new.example/#g'
+```
+
+### A domain of its own
+
+When a domain is chosen:
+
+1. Add a file `CNAME` to the root holding only the domain, e.g. `nexusdeluxe.example`.
+2. Point the domain at GitHub Pages: a `CNAME` record to `<owner>.github.io` for a subdomain,
+   or the four `A` records GitHub lists for an apex domain.
+3. Set the same domain under Settings > Pages > Custom domain and turn on Enforce HTTPS.
+4. Replace the github.io address everywhere with the command above.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `index.html` | the one page |
+| `css/site.css` | all styling |
+| `js/site.js` | the moving waveform and wave lines in the hero, the segment displays, reveals and the screen switches |
+| `img/` | the logo and mark from `nexus-deluxe/docs/brand`, favicons and manifest icons, the social card `og.png` |
+| `site.webmanifest` | name, icons and theme colour for browsers and home screens |
+| `img/screens/` | deck screens from the emulator |
+
+The hero waveform is drawn in the browser from a made-up track, so it is no recording of
+anyone's music. Animations stop while the tab is hidden or the part is off screen, and the Pause key under
+the waveform stops them all. With reduced motion asked for, the page draws one still frame
+and shows everything at once.
+
+## Search and sharing
+
+The title, description, Open Graph and Twitter card tags and the JSON-LD (`WebSite` and
+`SoftwareApplication`) are in the head of `index.html`. Keep them in step with the features
+and keep the page free of anything that reads as official or endorsed by Pioneer DJ or
+AlphaTheta. The social card `img/og.png` (1200 by 630) is rendered from `img/og-source.html`:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+  --window-size=1200,630 --screenshot=img/og.png "file://$PWD/img/og-source.html"
+pngquant --quality=80-95 --force --ext .png img/og.png
+```
+
+## Screenshots
+
+Every screen in `img/screens/` is a real screenshot from the emulator running a Nexus Deluxe
+build (`harness/`, `d.screenshot()` in the firmware repository), 480 pixels wide. On wide
+windows the page shows them at exactly 1x (the spotlights) or 2x (the hero) with
+`image-rendering: pixelated`, so they stay crisp; on narrow ones they scale smoothly. They are
+our own output; never put Pioneer firmware bytes or artwork here.
+
+| File | Shows |
+|---|---|
+| `hero.png` | the full build with the wide waveform on the music test stick: RGB, LEFT PLAYHEAD, BEAT NUMBERS, THEME BLACK |
+| `theme-light.png` | the same screen on THEME LIGHT |
+| `wave-blue.png`, `wave-rgb.png`, `wave-3band.png` | WAVE COLOR on the music test stick |
+| `stems.png`, `ahead.png`, `jump.png`, `bpm.png`, `phase.png`, `browse.png`, `utility.png` | from the mod tests in `work/shots/`; `browse.png` padded with black to the full screen height |
+
+Shrink new ones before adding them (`brew install pngquant`):
+
+```bash
+cd img/screens && for f in *.png; do pngquant --quality=85-100 --speed 1 --force --ext .png "$f"; done
+```

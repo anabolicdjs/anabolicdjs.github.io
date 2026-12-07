@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asmgecko.github.io/nexus-deluxe-site/sitemap.xml

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CDJ-2000NXS custom firmware with FLAC, stems and RGB waveforms | Nexus Deluxe</title>
+<meta name="description" content="Custom firmware for the CDJ-2000NXS: FLAC up to 24 bit, stems on the needle strip, RGB and 3BAND waveforms, beat jump, loop mode and more. Coming soon.">
+<meta name="theme-color" content="#050506">
+<meta name="color-scheme" content="dark">
+<!-- The site's address: here, in og:url, og:image, twitter:image, the JSON-LD, robots.txt and sitemap.xml (see README) -->
+<link rel="canonical" href="https://asmgecko.github.io/nexus-deluxe-site/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nexus Deluxe">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="Nexus Deluxe: custom firmware for the CDJ-2000NXS">
+<meta property="og:description" content="FLAC up to 24 bit, stems on the needle strip, RGB and 3BAND waveforms, beat jump and loop mode for the CDJ-2000NXS. Coming soon.">
+<meta property="og:url" content="https://asmgecko.github.io/nexus-deluxe-site/">
+<meta property="og:image" content="https://asmgecko.github.io/nexus-deluxe-site/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Nexus Deluxe logo next to a CDJ-2000NXS screen with an RGB waveform.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nexus Deluxe: custom firmware for the CDJ-2000NXS">
+<meta name="twitter:description" content="FLAC up to 24 bit, stems on the needle strip, RGB and 3BAND waveforms, beat jump and loop mode for the CDJ-2000NXS. Coming soon.">
+<meta name="twitter:image" content="https://asmgecko.github.io/nexus-deluxe-site/img/og.png">
+<meta name="twitter:image:alt" content="The Nexus Deluxe logo next to a CDJ-2000NXS screen with an RGB waveform.">
+
+<link rel="icon" href="img/nexus-deluxe-mark-dark.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="img/nexus-deluxe-dark.svg" as="image" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://asmgecko.github.io/nexus-deluxe-site/#website",
+      "name": "Nexus Deluxe",
+      "url": "https://asmgecko.github.io/nexus-deluxe-site/",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Nexus Deluxe",
+      "description": "Custom firmware for the CDJ-2000NXS with FLAC up to 24 bit, stems on the needle strip, RGB and 3BAND waveforms, beat jump, loop mode and gated hot cues.",
+      "url": "https://asmgecko.github.io/nexus-deluxe-site/",
+      "image": "https://asmgecko.github.io/nexus-deluxe-site/img/og.png",
+      "screenshot": "https://asmgecko.github.io/nexus-deluxe-site/img/screens/hero.png",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Pioneer CDJ-2000NXS firmware 1.44",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "isPartOf": { "@id": "https://asmgecko.github.io/nexus-deluxe-site/#website" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Nexus Deluxe, back to the top">
+      <img src="img/nexus-deluxe-mark-dark.svg" alt="" width="28" height="28">
+      <span>NEXUS <b>DELUXE</b></span>
+    </a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#features">Features</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="hero" id="top">
+  <div class="wrap hero-head">
+    <h1><img src="img/nexus-deluxe-dark.svg" alt="Nexus Deluxe" width="888" height="323" fetchpriority="high"><span class="sr-only">: custom firmware for the CDJ-2000NXS</span></h1>
+    <p class="soon" data-seg="COMING SOON">Coming soon</p>
+    <p class="lead" aria-hidden="true">Custom firmware for the <span class="nowrap">CDJ-2000NXS</span></p>
+  </div>
+
+  <div class="band">
+    <canvas class="lines" id="lines" aria-hidden="true"></canvas>
+    <canvas id="wave" aria-hidden="true"></canvas>
+    <div class="band-keys keys" role="group" aria-label="Colour of the animated waveform">
+      <button type="button" aria-pressed="false" data-mode="0">Blue</button>
+      <button type="button" aria-pressed="true" data-mode="1">RGB</button>
+      <button type="button" aria-pressed="false" data-mode="2">3Band</button>
+      <button type="button" aria-pressed="false" id="pause" class="pause" aria-label="Pause the animations">Pause</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <figure class="screen hero-deck">
+      <div class="bezel"><div class="glass">
+        <img src="img/screens/hero.png" width="480" height="255" alt="A CDJ-2000NXS screen running Nexus Deluxe: a track playing with an RGB waveform across the full width, the playhead a quarter in from the left, beat numbers above the waveform and the BPM at 120.19, on the black theme.">
+      </div></div>
+    </figure>
+  </div>
+</div>
+
+<section id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <div class="kicker"><span class="label">Features</span></div>
+    <h2 id="features-title">Unleash your CDJ-2000NXS</h2>
+    <p class="intro">Switch on what you want in the UTILITY menu, the rest stays stock.</p>
+
+    <div class="spots">
+
+      <article class="spot" aria-labelledby="g-flac">
+        <div class="specs" role="list" aria-label="FLAC formats">
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="16">16</span></div><span class="label">bit</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="24">24</span></div><span class="label">bit</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="44.1">44.1</span></div><span class="label">kHz</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="48">48</span></div><span class="label">kHz</span></div>
+        </div>
+        <div>
+          <span class="label">Formats</span>
+          <h3 id="g-flac">Play your FLAC files, up to 24 bit</h3>
+          <p>FLAC tracks load and play like any other, with their waveform, beat grid, cues and loops, from USB or SD. Export from rekordbox as usual; nothing needs converting.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-stems">
+        <figure class="screen">
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/stems.png" width="480" height="255" loading="lazy" decoding="async" alt="The stems panel open above the waveform on a CDJ-2000NXS: drums at 27 percent, harmony at 27 percent and vocals at 37 percent.">
+          </div></div>
+        </figure>
+        <div>
+          <span class="label">Stems</span>
+          <h3 id="g-stems">Take the vocals out, right on the deck</h3>
+          <p>Touch the right end of the needle strip and it turns into three faders for drums, harmony and vocals. Drop the vocals for an instrumental, or keep only the vocals for an acapella over the other deck.</p>
+          <p>You split a FLAC or WAV track at home with the included tool, or use the stems OverCue Desktop puts on your stick.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-wave">
+        <figure class="screen" data-switch>
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/wave-rgb.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the waveform in RGB: bass in red, highs in blue.">
+          </div></div>
+          <div class="keys" role="group" aria-label="Waveform colour">
+            <button type="button" aria-pressed="false" data-src="img/screens/wave-blue.png" data-alt="A CDJ-2000NXS screen with the deck's own blue waveform.">Blue</button>
+            <button type="button" aria-pressed="true" data-src="img/screens/wave-rgb.png" data-alt="A CDJ-2000NXS screen with the waveform in RGB: bass in red, highs in blue.">RGB</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/wave-3band.png" data-alt="A CDJ-2000NXS screen with the waveform in 3BAND: the low band in blue, the middle in amber, the highs in white.">3Band</button>
+          </div>
+        </figure>
+        <div>
+          <span class="label">Waveforms</span>
+          <h3 id="g-wave">See the kick, the vocal and the hats in colour</h3>
+          <p>RGB colours the waveform by its sound, with bass in red, the middle in green and the highs in blue. 3BAND layers the low, middle and high bands in blue, amber and white. Both the big waveform and the overview follow.</p>
+          <p>The colours come from the analysis rekordbox already exports to your stick.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-perf">
+        <figure class="screen">
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/jump.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the beat jump size, JUMP 4, shown next to TRACK.">
+          </div></div>
+        </figure>
+        <div>
+          <span class="label">Performance</span>
+          <h3 id="g-perf">Jump, loop and cue in time</h3>
+          <ul class="points">
+            <li><h4>Beat jump</h4> SEARCH or TRACK jumps 1, 2, 4, 8 or 16 beats along the beat grid, playing or paused, and the track stays in time.</li>
+            <li><h4>Loop mode</h4> One press on LOOP MODE makes a four-beat loop. Each press after that halves it, and a long hold makes eight beats.</li>
+            <li><h4>Gated hot cues</h4> In pause, a hot cue plays only while you hold its pad, like a sampler.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-screen">
+        <figure class="screen" data-switch>
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/ahead.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the playhead a quarter in from the left and beat counts of 4 and 8 above the waveform.">
+          </div></div>
+          <div class="keys" role="group" aria-label="Screen view">
+            <button type="button" aria-pressed="true" data-src="img/screens/ahead.png" data-alt="A CDJ-2000NXS screen with the playhead a quarter in from the left and beat counts of 4 and 8 above the waveform.">Playhead</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/bpm.png" data-alt="A CDJ-2000NXS screen with the BPM shown to two decimals: 101.30.">BPM</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/phase.png" data-alt="A CDJ-2000NXS screen with phase meter type 2: the master's beats in orange on top and this deck's in blue below, scrolling under a fixed line.">Phase</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/hero.png" data-alt="A CDJ-2000NXS screen on the BLACK theme, the grey backgrounds turned pure black.">Black</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/theme-light.png" data-alt="A CDJ-2000NXS screen on the LIGHT theme: a white screen with black text, the colours kept.">Light</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/browse.png" data-alt="The CDJ-2000NXS browse list sorted by BPM and by KEY, every track showing its key and BPM together, such as Fm 174.0.">Browse</button>
+          </div>
+        </figure>
+        <div>
+          <span class="label">Screen</span>
+          <h3 id="g-screen">A clearer screen and browse list</h3>
+          <ul class="points">
+            <li><h4>Left playhead and beat numbers</h4> The playhead sits a quarter in from the left, and numbers count the beats ahead, so the next phrase is easy to see coming.</li>
+            <li><h4>BPM to two decimals</h4> 101.25 where the deck used to show 101.3.</li>
+            <li><h4>Phase meter type 2</h4> Your beats and the master's scroll as two rulers, so you see how far apart they are.</li>
+            <li><h4>Black and light themes</h4> BLACK for a dark booth, LIGHT for daylight and outdoor stages.</li>
+            <li><h4>Key and BPM in browse</h4> Sorted by BPM or KEY, every track shows both, such as <code>Fm 174.0</code>.</li>
+          </ul>
+          <p>You can also build it with a waveform across the full width of the screen, and switch error popups such as USB ERROR off.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-keep">
+        <figure class="screen">
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/utility.png" width="480" height="255" loading="lazy" decoding="async" alt="The UTILITY menu of a CDJ-2000NXS with the new rows GATED HOTCUES, LOOP MODE and SEARCH BEAT JUMP below VERSION No.">
+          </div></div>
+        </figure>
+        <div>
+          <span class="label">Settings</span>
+          <h3 id="g-keep">Your settings travel with your stick</h3>
+          <p>Your choices are saved on your USB stick, or the SD card when there is no stick, so a deck running Nexus Deluxe picks them up when you plug in.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/nexus-deluxe-mark-dark.svg" alt="" width="32" height="32" loading="lazy">
+    <p>Not affiliated with Pioneer DJ or AlphaTheta. Pioneer DJ, CDJ and rekordbox are trademarks of their owners.</p>
+  </div>
+</footer>
+</body>
+</html>
