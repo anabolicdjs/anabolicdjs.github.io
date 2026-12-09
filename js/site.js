@@ -482,6 +482,25 @@
     }
   }
 
+  // ---------- the product in view is the one lit in the header ----------
+
+  function wayfinder() {
+    var links = document.querySelectorAll('.top nav a[href^="#"]');
+    if (!('IntersectionObserver' in window)) { return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) { return; }
+        links.forEach(function (a) { a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + e.target.id)); });
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    links.forEach(function (a) {
+      var target = document.querySelector(a.getAttribute('href'));
+      if (target) { io.observe(target); }
+    });
+    var top = document.getElementById('top');      // back at the hero: neither
+    if (top) { io.observe(top); }
+  }
+
   // ---------- screens with a row of keys under them ----------
 
   function switches() {
@@ -506,6 +525,7 @@
   document.querySelectorAll('.kicker').forEach(kickerWave);
   reveals();
   switches();
+  wayfinder();
   pauser();
   wake();
 })();
