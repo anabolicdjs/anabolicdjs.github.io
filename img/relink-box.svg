@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330">
-  <title>Nexus Uplink</title>
+  <title>Relink</title>
   <defs>
     <linearGradient id="lid" gradientUnits="userSpaceOnUse" x1="223" y1="67" x2="263" y2="175">
       <stop stop-color="#34383f"/>
@@ -53,8 +53,6 @@
     <filter id="glow" x="-.5" y="-3" width="2" height="7">
       <feGaussianBlur stdDeviation="2.5"/>
     </filter>
-    <clipPath id="c1"><rect x="-20" width="880" height="120"/></clipPath>
-    <clipPath id="c2"><rect x="-20" y="154" width="880" height="45"/></clipPath>
   </defs>
 
   <ellipse cx="288" cy="279" rx="211" ry="37" fill="url(#floor)"/>
@@ -112,14 +110,19 @@
   <path d="M248 178V278" stroke="#7b838d" stroke-opacity=".24"/>
 
   <g transform="matrix(1 -.2 1 .5 110 104)">
-    <g transform="translate(28 43) scale(.17 .25)" fill="none" stroke-linecap="square" stroke-miterlimit="8">
-      <g clip-path="url(#c1)">
-        <path d="M12 108L12 84L12 60L12 36L12 12L36 36L60 60L84 84L108 108L108 84L108 60L108 36L108 12M180 60L180 36L180 12L204 12L228 12L252 12L276 12M252 60L228 60L204 60L180 60L180 84L180 108L204 108L228 108L252 108L276 108M348 12L372 36L396 60L420 84L444 108M348 108L372 84L396 60L420 36L444 12M516 12L516 36L516 60L516 84L540 108L564 108L588 108L612 108L636 84L636 60L636 36L636 12M708 108L732 108L756 108L780 108L804 108L828 84L804 60L780 60L756 60L732 60L708 36L732 12L756 12L780 12L804 12L828 12" stroke="#d9dadc" stroke-width="18.7"/>
+    <svg x="22.2" y="54" width="155.6" height="30" viewBox="-20 0 889 120" preserveAspectRatio="none" overflow="hidden">
+      <defs>
+        <clipPath id="relbox-leg"><rect x="0" y="60" width="144" height="60"/></clipPath>
+      </defs>
+      <g fill="none" stroke="#d9dadc" stroke-width="18.72" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="8">
+        <path d="M12 108V12H84L108 36L84 60H12"/>
+        <path d="M48 54L120 126" clip-path="url(#relbox-leg)"/>
+        <path d="M270 12H174V108H270 M174 60H246"/>
+        <path d="M336 12V108H432"/>
+        <path d="M498 12V108"/>
+        <path d="M564 108V12L660 108V12"/>
+        <path d="M726 12V108 M726 60H774 M840 -6L774 60L840 126"/>
       </g>
-      <g clip-path="url(#c2)">
-        <path d="M213 158.5V185.5L222 194.5H249L258 185.5V158.5M303 194.5V158.5H330L339 167.5L330 176.5H303M384 158.5V194.5H420M465 158.5V194.5M510 194.5V158.5L546 194.5V158.5M591 158.5V194.5M627 158.5L609 176.5L627 194.5M591 176.5H609" stroke="#a7adb7" stroke-width="7.2"/>
-      </g>
-      <path d="M0 176.5H178.5 M661.5 176.5H840" stroke="#626b76" stroke-width="4"/>
-    </g>
+    </svg>
   </g>
 </svg>

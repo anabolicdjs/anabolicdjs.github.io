@@ -1,43 +1,17 @@
-# nexus-deluxe-site
+# site
 
-The website for Nexus Deluxe, custom firmware for the CDJ-2000NXS, and Nexus Uplink, a small box
-that brings streaming to every CDJ on the LINK network. For now a coming soon page with the
-features of both.
+The website for Infinite, custom firmware for the CDJ-2000NXS, and Relink, a small box that
+brings streaming to every CDJ on the LINK network. For now a coming soon page with the features
+of both.
 
 Plain static HTML, CSS and JavaScript: no build step, no framework, no fonts or scripts from
-anywhere else. To work on it, serve the folder:
+anywhere else. It is served locally for now, with no domain yet:
 
 ```bash
 python3 -m http.server 8000
 ```
 
 and open http://localhost:8000.
-
-## Deploying
-
-`.github/workflows/pages.yml` publishes the repository root to GitHub Pages on every push to
-`master`. In the repository's settings on GitHub, set Pages > Build and deployment > Source to
-GitHub Actions once.
-
-The site then lives at `https://<owner>.github.io/<repo>/`. For now the page assumes
-`https://asmgecko.github.io/nexus-deluxe-site/`. That address must change once the domain or
-the repository is final. It sits in `index.html` (canonical, `og:url`, `og:image`,
-`twitter:image` and the JSON-LD), `robots.txt` and `sitemap.xml`, so replace it in one go:
-
-```bash
-grep -rl 'asmgecko.github.io/nexus-deluxe-site' . --exclude-dir=.git \
-  | xargs sed -i '' 's#https://asmgecko.github.io/nexus-deluxe-site/#https://new.example/#g'
-```
-
-### A domain of its own
-
-When a domain is chosen:
-
-1. Add a file `CNAME` to the root holding only the domain, e.g. `nexusdeluxe.example`.
-2. Point the domain at GitHub Pages: a `CNAME` record to `<owner>.github.io` for a subdomain,
-   or the four `A` records GitHub lists for an apex domain.
-3. Set the same domain under Settings > Pages > Custom domain and turn on Enforce HTTPS.
-4. Replace the github.io address everywhere with the command above.
 
 ## Layout
 
@@ -46,12 +20,11 @@ When a domain is chosen:
 | `index.html` | the one page |
 | `css/site.css` | all styling |
 | `js/site.js` | the moving waveform and wave lines in the hero, the segment displays, reveals, the screen switches and the header link of the product in view |
-| `img/` | the logo and mark from `nexus-deluxe/docs/brand`, favicons and manifest icons, the social card `og.png` |
-| `img/nexus-uplink-dark.svg` | the Uplink wordmark: the Deluxe logo with UPLINK in the same letterforms |
-| `img/nexus-uplink-box.svg` | the Uplink box, drawn; the booth at the top of the Uplink section is inline in `index.html` |
+| `img/` | the logo and mark from `infinite/docs/brand`, favicons and manifest icons, the social card `og.png` |
+| `img/relink-dark.svg` | the Relink wordmark, in the letterforms of the Infinite logo |
+| `img/relink-box.svg` | the Relink box, drawn; the booth at the top of the Relink section is inline in `index.html` |
 | `site.webmanifest` | name, icons and theme colour for browsers and home screens |
 | `img/screens/` | deck screens from the emulator |
-| `tools/cachebust.py` | run by the deploy: adds `?v=<hash>` to every css, js and image link, so a change shows without a hard refresh |
 
 The hero waveform is drawn in the browser from a made-up track, so it is no recording of
 anyone's music. Animations stop while the tab is hidden or the part is off screen, and the Pause key under
@@ -61,10 +34,12 @@ and shows everything at once.
 ## Search and sharing
 
 The title, description, Open Graph and Twitter card tags and the JSON-LD (`WebSite`, a
-`SoftwareApplication` for Nexus Deluxe and a `Product` for Nexus Uplink) are in the head of
+`SoftwareApplication` for Infinite and a `Product` for Relink) are in the head of
 `index.html`. Keep them in step with the features
 and keep the page free of anything that reads as official or endorsed by Pioneer DJ or
-AlphaTheta. The social card `img/og.png` (1200 by 630) is rendered from `img/og-source.html`:
+AlphaTheta. Without a domain the links in those tags are relative; social sites need `og:image`
+and `twitter:image` as full URLs, so make them absolute once the site has an address. The
+social card `img/og.png` (1200 by 630) is rendered from `img/og-source.html`:
 
 ```bash
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
@@ -74,7 +49,7 @@ pngquant --quality=80-95 --force --ext .png img/og.png
 
 ## Screenshots
 
-Every screen in `img/screens/` is a real screenshot from the emulator running a Nexus Deluxe
+Every screen in `img/screens/` is a real screenshot from the emulator running an Infinite
 build (`harness/` in the firmware repository), 480 by 255 pixels. On wide
 windows the page shows them at exactly 1x (the spotlights) or 2x (the hero) with
 `image-rendering: pixelated`, so they stay crisp; on narrow ones they scale smoothly. They are

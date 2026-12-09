@@ -1,4 +1,4 @@
-// Nexus site: the moving waveform, the wave lines, the segment display, reveals and the screen switches.
+// The moving waveform, the wave lines, the segment display, reveals and the screen switches.
 (function () {
   'use strict';
 

@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Nexus Deluxe and Nexus Uplink social card</title>
+<title>Infinite and Relink social card</title>
 <style>
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
   body {
@@ -13,7 +13,8 @@
   }
   .col { display: flex; flex-direction: column; align-items: center; }
   .col > img:first-child { width: 400px; height: auto; display: block; }
-  .col p { margin: 6px 0 0; font-size: 14px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #a3a8b0; }
+  .col + .col > img:first-child { width: 356px; }
+  .col p { margin: 16px 0 0; font-size: 14px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #a3a8b0; }
   .bezel { margin-top: 34px; padding: 14px; border-radius: 14px; background: linear-gradient(160deg, #1c1e22, #0c0d0f 55%, #121316);
     box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 0 0 1px #000, 0 40px 90px -30px rgba(32,144,184,.55); }
   .bezel img { display: block; width: 480px; height: 255px; image-rendering: pixelated; border-radius: 3px; }
@@ -23,14 +24,14 @@
 </head>
 <body>
   <div class="col">
-    <img src="nexus-deluxe-dark.svg" alt="Nexus Deluxe">
+    <img src="infinite-dark.svg" alt="Infinite">
     <p>Custom firmware for the <span style="white-space: nowrap">CDJ-2000NXS</span></p>
     <div class="bezel"><img src="screens/hero.png" alt=""></div>
   </div>
   <div class="col">
-    <img src="nexus-uplink-dark.svg" alt="Nexus Uplink">
+    <img src="relink-dark.svg" alt="Relink">
     <p>Streaming for every CDJ</p>
-    <img class="unit" src="nexus-uplink-box.svg" alt="">
+    <img class="unit" src="relink-box.svg" alt="">
   </div>
   <p class="soon">Coming soon</p>
 </body>
