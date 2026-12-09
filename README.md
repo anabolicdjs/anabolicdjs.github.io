@@ -5,13 +5,31 @@ brings streaming to every CDJ on the LINK network. For now a coming soon page wi
 of both.
 
 Plain static HTML, CSS and JavaScript: no build step, no framework, no fonts or scripts from
-anywhere else. It is served locally for now, with no domain yet:
+anywhere else. To work on it, serve the folder:
 
 ```bash
 python3 -m http.server 8000
 ```
 
 and open http://localhost:8000.
+
+## Deploying
+
+The site lives at https://cdjcfw.github.io/, from the repository `cdjcfw/cdjcfw.github.io` on
+GitHub (the remote `github`; `kirovair` on git.kirovair.nl is the private mirror).
+`.github/workflows/pages.yml` publishes the repository root to GitHub Pages on every push to
+`master`. In the repository's settings on GitHub, set Pages > Build and deployment > Source to
+GitHub Actions once.
+
+The address sits in `index.html` (canonical, `og:url`, `og:image`, `twitter:image` and the
+JSON-LD), `robots.txt` and `sitemap.xml`. For a domain of its own later, add a `CNAME` file
+holding only the domain, point the domain at GitHub Pages, set it under Settings > Pages >
+Custom domain with Enforce HTTPS, and replace the address everywhere:
+
+```bash
+grep -rl 'cdjcfw.github.io' . --exclude-dir=.git \
+  | xargs sed -i '' 's#https://cdjcfw.github.io/#https://new.example/#g'
+```
 
 ## Layout
 
@@ -25,6 +43,7 @@ and open http://localhost:8000.
 | `img/relink-box.svg` | the Relink box, drawn; the booth at the top of the Relink section is inline in `index.html` |
 | `site.webmanifest` | name, icons and theme colour for browsers and home screens |
 | `img/screens/` | deck screens from the emulator |
+| `tools/cachebust.py` | run by the deploy: adds `?v=<hash>` to every css, js and image link, so a change shows without a hard refresh |
 
 The hero waveform is drawn in the browser from a made-up track, so it is no recording of
 anyone's music. Animations stop while the tab is hidden or the part is off screen, and the Pause key under
@@ -37,9 +56,7 @@ The title, description, Open Graph and Twitter card tags and the JSON-LD (`WebSi
 `SoftwareApplication` for Infinite and a `Product` for Relink) are in the head of
 `index.html`. Keep them in step with the features
 and keep the page free of anything that reads as official or endorsed by Pioneer DJ or
-AlphaTheta. Without a domain the links in those tags are relative; social sites need `og:image`
-and `twitter:image` as full URLs, so make them absolute once the site has an address. The
-social card `img/og.png` (1200 by 630) is rendered from `img/og-source.html`:
+AlphaTheta. The social card `img/og.png` (1200 by 630) is rendered from `img/og-source.html`:
 
 ```bash
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
