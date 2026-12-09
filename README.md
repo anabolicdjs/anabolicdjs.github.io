@@ -92,6 +92,7 @@ and hot cue A of No Go Zone given a colour and the name DROP.
 | `stems.png` | the stems panel with the vocals down |
 | `phrases.png`, `cues.png` | PHRASES and CUE COLORS |
 | `jump.png`, `ahead.png`, `bpm.png`, `phase.png` | JUMP 4, LEFT PLAYHEAD with BEAT NUMBERS, the BPM to two decimals, PHASE METER TYPE 2 next to a tempo master |
+| `stacked.png` | PHASE METER TYPE 3 on a second deck, in RGB, with No Go Zone playing on the master |
 | `browse.png`, `preview.png` | the track list with key and BPM, and with PREVIEW WAVEFORM in RGB |
 | `utility.png` | the end of UTILITY |
 | `start.png` | the start screen without a track |
