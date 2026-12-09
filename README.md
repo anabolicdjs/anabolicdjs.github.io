@@ -38,7 +38,7 @@ grep -rl 'anabolicdj.github.io' . --exclude-dir=.git \
 | `index.html` | the one page |
 | `css/site.css` | all styling |
 | `js/site.js` | the moving waveform and wave lines in the hero, the segment displays, reveals, the screen switches and the header link of the product in view |
-| `img/` | the logo and mark from `infinite/docs/brand`, favicons and manifest icons, the social card `og.png` |
+| `img/` | the logo and mark from `infinite-firmware/docs/brand`, favicons and manifest icons, the social card `og.png` |
 | `img/relink-dark.svg` | the Relink wordmark, in the letterforms of the Infinite logo |
 | `img/relink-box.svg` | the Relink box, drawn; the booth at the top of the Relink section is inline in `index.html` |
 | `site.webmanifest` | name, icons and theme colour for browsers and home screens |
