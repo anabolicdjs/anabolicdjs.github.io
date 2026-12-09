@@ -15,7 +15,7 @@ and open http://localhost:8000.
 
 ## Deploying
 
-The site lives at https://cdjcfw.github.io/, from the repository `cdjcfw/cdjcfw.github.io` on
+The site lives at https://anabolicdj.github.io/, from the repository `anabolicdj/anabolicdj.github.io` on
 GitHub (the remote `github`; `kirovair` on git.kirovair.nl is the private mirror).
 `.github/workflows/pages.yml` publishes the repository root to GitHub Pages on every push to
 `master`. In the repository's settings on GitHub, set Pages > Build and deployment > Source to
@@ -27,8 +27,8 @@ holding only the domain, point the domain at GitHub Pages, set it under Settings
 Custom domain with Enforce HTTPS, and replace the address everywhere:
 
 ```bash
-grep -rl 'cdjcfw.github.io' . --exclude-dir=.git \
-  | xargs sed -i '' 's#https://cdjcfw.github.io/#https://new.example/#g'
+grep -rl 'anabolicdj.github.io' . --exclude-dir=.git \
+  | xargs sed -i '' 's#https://anabolicdj.github.io/#https://new.example/#g'
 ```
 
 ## Layout
