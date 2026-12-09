@@ -171,10 +171,10 @@
       <article class="spot" aria-labelledby="g-rb">
         <figure class="screen" data-switch>
           <div class="bezel"><div class="glass">
-            <img src="img/screens/phrases.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the track's phrases as coloured blocks under the waveform and the overview.">
+            <img src="img/screens/phrases.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the track's phrases in colour under the waveform and in the bar under the overview.">
           </div></div>
           <div class="keys" role="group" aria-label="rekordbox analysis">
-            <button type="button" aria-pressed="true" data-src="img/screens/phrases.png" data-alt="A CDJ-2000NXS screen with the track's phrases as coloured blocks under the waveform and the overview.">Phrases</button>
+            <button type="button" aria-pressed="true" data-src="img/screens/phrases.png" data-alt="A CDJ-2000NXS screen with the track's phrases in colour under the waveform and in the bar under the overview.">Phrases</button>
             <button type="button" aria-pressed="false" data-src="img/screens/cues.png" data-alt="A CDJ-2000NXS screen with hot cues A, B and C in the colours and names set in rekordbox.">Hot cues</button>
           </div>
         </figure>
@@ -182,7 +182,7 @@
           <span class="label">rekordbox</span>
           <h3 id="g-rb">Phrases and all your hot cues</h3>
           <ul class="points">
-            <li><h4>Phrases</h4> Intro, verse, chorus, breakdown and outro as coloured blocks under both waveforms, so you see the drop coming.</li>
+            <li><h4>Phrases</h4> Intro, verse, chorus, breakdown and outro in colour under the waveform and in the bar under the overview, so you see the drop coming.</li>
             <li><h4>Hot cue colours and names</h4> Your hot cues take the colour and the name you gave them in rekordbox.</li>
             <li><h4>All eight hot cues</h4> Hold REC MODE and press a pad to switch the pads to A to C, D to F or G and H.</li>
           </ul>
@@ -232,6 +232,7 @@
             <button type="button" aria-pressed="false" data-src="img/screens/hero.png" data-alt="A CDJ-2000NXS screen on the BLACK theme, the grey backgrounds turned pure black.">Black</button>
             <button type="button" aria-pressed="false" data-src="img/screens/theme-light.png" data-alt="A CDJ-2000NXS screen on the LIGHT theme: a white screen with black text, the colours kept.">Light</button>
             <button type="button" aria-pressed="false" data-src="img/screens/browse.png" data-alt="The CDJ-2000NXS browse list sorted by BPM and by KEY, every track showing its key and BPM together, such as Fm 174.0.">Browse</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/preview.png" data-alt="The CDJ-2000NXS browse list with a small blue waveform of each track where the disc icon was.">Preview</button>
           </div>
         </figure>
         <div>
@@ -243,6 +244,7 @@
             <li><h4>Phase meter type 2</h4> Your beats and the master's scroll as two rulers, so you see how far apart they are.</li>
             <li><h4>Black and light themes</h4> BLACK for a dark booth, LIGHT for daylight and outdoor stages.</li>
             <li><h4>Key and BPM in browse</h4> Sorted by BPM or KEY, every track shows both, such as <code>Fm 174.0</code>.</li>
+            <li><h4>Waveforms in the browse list</h4> Each track shows a small waveform where the disc icon was, in the colours of WAVE COLOR, also in the lists of a linked player.</li>
           </ul>
           <p>You can also build it with a waveform across the full width of the screen, and switch error popups such as USB ERROR off.</p>
         </div>
@@ -287,7 +289,7 @@
           <tr>
             <th scope="row">PHRASES</th>
             <td><div class="keys" role="group" aria-label="PHRASES"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
-            <td class="what"><p data-v="0"><b>OFF</b> No phrases, as stock.</p><p data-v="1" class="on"><b>ON</b> Intro, verse, chorus, breakdown and outro as coloured blocks under both waveforms. From the next track you load.</p></td>
+            <td class="what"><p data-v="0"><b>OFF</b> No phrases, as stock.</p><p data-v="1" class="on"><b>ON</b> Intro, verse, chorus, breakdown and outro in colour under the waveform and in the bar under the overview. From the next track you load.</p></td>
           </tr>
           <tr>
             <th scope="row">CUE COLORS</th>
@@ -349,6 +351,11 @@
             <th scope="row">THEME</th>
             <td><div class="keys" role="group" aria-label="THEME"><button type="button" aria-pressed="false" data-v="0" data-stock>STOCK</button><button type="button" aria-pressed="true" data-v="1">BLACK</button><button type="button" aria-pressed="false" data-v="2">LIGHT</button></div></td>
             <td class="what"><p data-v="0"><b>STOCK</b> The screen as it comes.</p><p data-v="1" class="on"><b>BLACK</b> The dark greys turn pure black, for a dark booth.</p><p data-v="2"><b>LIGHT</b> A white screen with black text, the colours kept, for daylight and outdoor stages.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">PREVIEW WAVEFORM</th>
+            <td><div class="keys" role="group" aria-label="PREVIEW WAVEFORM"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> The disc icon in front of each track, as stock.</p><p data-v="1" class="on"><b>ON</b> A small waveform of each track in its place, in the colours of WAVE COLOR. Also in the lists of a linked player.</p></td>
           </tr>
           <tr>
             <th scope="row">HIDE ERRORS</th>
