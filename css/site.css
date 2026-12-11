@@ -93,6 +93,9 @@ code, kbd {
 .top .wrap { display: flex; align-items: center; gap: 28px; height: 60px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; }
 .brand img { width: 28px; height: 28px; border-radius: 6px; }
+/* the umbrella name, in the deck's small caps, and its line after a thin rule */
+.brand .name { font-size: 13px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; white-space: nowrap; }
+.brand .tag { padding-left: 10px; border-left: 1px solid var(--line); color: var(--label); font-size: 13px; white-space: nowrap; }
 .top nav { margin-left: auto; }
 .top nav ul { display: flex; gap: 22px; list-style: none; margin: 0; padding: 0; }
 .top nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
@@ -367,6 +370,7 @@ footer p { margin: 0; color: var(--label); font-size: 13.5px; }
   .top nav { overflow-x: auto; }
   .top nav ul { gap: 16px; }
   .top nav a { font-size: 13.5px; white-space: nowrap; }
+  .brand .tag { display: none; }
   .hero { padding-top: 56px; }
   .duo { grid-template-columns: minmax(0, 1fr); }
   .hero h1 { display: grid; gap: 40px; }
