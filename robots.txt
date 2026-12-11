@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://anabolicdj.github.io/sitemap.xml
+Sitemap: https://anabolicdjs.github.io/sitemap.xml
