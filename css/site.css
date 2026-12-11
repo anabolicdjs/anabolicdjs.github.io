@@ -400,6 +400,15 @@ footer p { margin: 0; color: var(--label); font-size: 13.5px; }
 /* ---------- settings: the UTILITY rows, each with its choices as keys ---------- */
 
 .setlist { margin-top: 112px; }
+/* every feature in a few short lists, side by side */
+.featurelist { margin-top: 112px; }
+.featurelist h3 { font-size: clamp(26px, 3.2vw, 34px); }
+.featurelist .groups { columns: 3 240px; column-gap: 48px; margin-top: 36px; }
+.featurelist .groups > div { break-inside: avoid; padding-bottom: 32px; }
+.featurelist .label { color: var(--blue-hi); }
+.featurelist ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; color: var(--muted); }
+.featurelist li { position: relative; padding-left: 16px; }
+.featurelist li::before { content: ""; position: absolute; left: 0; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--blue); }
 .setlist h3 { font-size: clamp(26px, 3.2vw, 34px); }
 .setlist table { width: 100%; margin-top: 36px; border-collapse: collapse; }
 .setlist tr { border-top: 1px solid var(--line-soft); }

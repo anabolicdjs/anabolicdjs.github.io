@@ -320,7 +320,7 @@
   var GLYPHS = {
     C: 'afed', O: 'abcdef', M: 'fbcehj', I: 'adil', N: 'fbcehm', G: 'afedcq', S: 'afpqcd',
     A: 'abcefpq', B: 'abcdilq', D: 'abcdil', E: 'afedpq', F: 'afep', L: 'fed', P: 'abfepq',
-    T: 'ail', U: 'bcdef', V: 'fekj', W: 'febckm', Y: 'hjl', '-': 'pq',
+    T: 'ail', U: 'bcdef', V: 'fekj', W: 'febckm', Y: 'hjl', R: 'abfepqm', X: 'hjkm', '-': 'pq',
     '0': 'abcdef', '1': 'bc', '2': 'abpqed', '3': 'abqcd', '4': 'fpqbc', '5': 'afpqcd', '6': 'afedcpq', '8': 'abcdefpq', ' ': ''
   };
   function hseg(x1, x2, y) {
