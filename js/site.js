@@ -505,12 +505,13 @@
 
   function switches() {
     document.querySelectorAll('[data-switch]').forEach(function (fig) {
-      var img = fig.querySelector('img'), keys = fig.querySelectorAll('button[data-src]');
+      var img = fig.querySelector('img'), note = fig.querySelector('.note'), keys = fig.querySelectorAll('button[data-src]');
       keys.forEach(function (key) {
         key.addEventListener('click', function () {
           keys.forEach(function (k) { k.setAttribute('aria-pressed', String(k === key)); });
           img.src = key.dataset.src;
           img.alt = key.dataset.alt;
+          if (note && key.dataset.note) { note.textContent = key.dataset.note; }
         });
         new Image().src = key.dataset.src;    // tiny files: fetch them now so a switch never blinks
       });

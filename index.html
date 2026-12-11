@@ -183,10 +183,11 @@
             <img src="img/screens/wave-rgb.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the waveform in RGB: bass in red, highs in blue.">
           </div></div>
           <div class="keys" role="group" aria-label="Waveform colour">
-            <button type="button" aria-pressed="false" data-src="img/screens/wave-blue.png" data-alt="A CDJ-2000NXS screen with the deck's own blue waveform.">Blue</button>
-            <button type="button" aria-pressed="true" data-src="img/screens/wave-rgb.png" data-alt="A CDJ-2000NXS screen with the waveform in RGB: bass in red, highs in blue.">RGB</button>
-            <button type="button" aria-pressed="false" data-src="img/screens/wave-3band.png" data-alt="A CDJ-2000NXS screen with the waveform in 3BAND: the low band in blue, the middle in amber, the highs in white.">3Band</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/wave-blue.png" data-note="The deck&#x27;s own blue waveform, as stock." data-alt="A CDJ-2000NXS screen with the deck's own blue waveform.">Blue</button>
+            <button type="button" aria-pressed="true" data-src="img/screens/wave-rgb.png" data-note="RGB: red where the bass is, green for the middle, blue for the highs." data-alt="A CDJ-2000NXS screen with the waveform in RGB: bass in red, highs in blue.">RGB</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/wave-3band.png" data-note="3BAND: the low band in blue, the middle in amber, the highs in white, layered." data-alt="A CDJ-2000NXS screen with the waveform in 3BAND: the low band in blue, the middle in amber, the highs in white.">3Band</button>
           </div>
+          <p class="note" aria-live="polite">RGB: red where the bass is, green for the middle, blue for the highs.</p>
         </figure>
         <div>
           <span class="label">Waveforms</span>
@@ -196,15 +197,36 @@
         </div>
       </article>
 
+      <article class="spot" aria-labelledby="g-phase">
+        <figure class="screen" data-switch>
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/stacked.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with PHASE METER TYPE 3: the master's waveform in a band above this deck's own waveform, both in RGB.">
+          </div></div>
+          <div class="keys" role="group" aria-label="Phase meter">
+            <button type="button" aria-pressed="false" data-src="img/screens/phase-stock.png" data-note="TYPE 1, as stock: two rows of four boxes, a box for each beat of the bar. They tell you which beat each deck is on, not how far apart the beats are." data-alt="A CDJ-2000NXS screen with the deck's own phase meter: two rows of four boxes under the waveform.">Stock</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/phase.png" data-note="TYPE 2: the master's beats in orange on top, yours in blue below, both scrolling under the fixed line. When the ticks line up, the beats are in phase." data-alt="A CDJ-2000NXS screen with PHASE METER TYPE 2: the master's beats in orange on top and this deck's in blue below, scrolling under a fixed line.">Type 2</button>
+            <button type="button" aria-pressed="true" data-src="img/screens/stacked.png" data-note="TYPE 3: the master's waveform in a band right above yours, at the same zoom. When its kicks sit over your kicks, the beats are in phase." data-alt="A CDJ-2000NXS screen with PHASE METER TYPE 3: the master's waveform in a band above this deck's own waveform, both in RGB.">Type 3</button>
+          </div>
+          <p class="note" aria-live="polite">TYPE 3: the master's waveform in a band right above yours, at the same zoom. When its kicks sit over your kicks, the beats are in phase.</p>
+        </figure>
+        <div>
+          <span class="label">Phase meter</span>
+          <h3 id="g-phase">See how far apart the beats are</h3>
+          <p>The deck's own phase meter only shows which beat of the bar each deck is on. UTILITY &gt; PHASE METER gives you two more ways to see the master's beats against yours, so you can tell by how much you are early or late.</p>
+          <p>TYPE 2 shows both decks' beats as rulers. TYPE 3 shows the master's whole waveform above yours, in the colours of WAVE COLOR. The master can be any linked player with a rekordbox track on USB or SD.</p>
+        </div>
+      </article>
+
       <article class="spot" aria-labelledby="g-rb">
         <figure class="screen" data-switch>
           <div class="bezel"><div class="glass">
             <img src="img/screens/phrases.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the track's phrases in colour under the waveform and in the bar under the overview.">
           </div></div>
           <div class="keys" role="group" aria-label="rekordbox analysis">
-            <button type="button" aria-pressed="true" data-src="img/screens/phrases.png" data-alt="A CDJ-2000NXS screen with the track's phrases in colour under the waveform and in the bar under the overview.">Phrases</button>
-            <button type="button" aria-pressed="false" data-src="img/screens/cues.png" data-alt="A CDJ-2000NXS screen with hot cue A in the pink and with the name DROP it was given in rekordbox.">Hot cues</button>
+            <button type="button" aria-pressed="true" data-src="img/screens/phrases.png" data-note="Each phrase of the track in its own colour, under the waveform and under the overview." data-alt="A CDJ-2000NXS screen with the track's phrases in colour under the waveform and in the bar under the overview.">Phrases</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/cues.png" data-note="Hot cue A in the colour and with the name DROP it got in rekordbox." data-alt="A CDJ-2000NXS screen with hot cue A in the pink and with the name DROP it was given in rekordbox.">Hot cues</button>
           </div>
+          <p class="note" aria-live="polite">Each phrase of the track in its own colour, under the waveform and under the overview.</p>
         </figure>
         <div>
           <span class="label">rekordbox</span>
@@ -254,15 +276,14 @@
             <img src="img/screens/ahead.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the playhead a quarter in from the left and beat counts of 4, 8 and 16 above the waveform.">
           </div></div>
           <div class="keys" role="group" aria-label="Screen view">
-            <button type="button" aria-pressed="true" data-src="img/screens/ahead.png" data-alt="A CDJ-2000NXS screen with the playhead a quarter in from the left and beat counts of 4, 8 and 16 above the waveform.">Playhead</button>
-            <button type="button" aria-pressed="false" data-src="img/screens/bpm.png" data-alt="A CDJ-2000NXS screen with the BPM shown to two decimals: 147.66.">BPM</button>
-            <button type="button" aria-pressed="false" data-src="img/screens/phase.png" data-alt="A CDJ-2000NXS screen with phase meter type 2: the master's beats in orange on top and this deck's in blue below, scrolling under a fixed line.">Phase</button>
-            <button type="button" aria-pressed="false" data-src="img/screens/stacked.png" data-alt="A CDJ-2000NXS screen with phase meter type 3: the master's waveform, No Go Zone by Pegassi, in a band above this deck's own waveform, both in RGB.">Stacked</button>
-            <button type="button" aria-pressed="false" data-src="img/screens/hero.png" data-alt="A CDJ-2000NXS screen on the BLACK theme, the grey backgrounds turned pure black.">Black</button>
-            <button type="button" aria-pressed="false" data-src="img/screens/theme-light.png" data-alt="A CDJ-2000NXS screen on the LIGHT theme: a white screen with black text, the colours kept.">Light</button>
-            <button type="button" aria-pressed="false" data-src="img/screens/browse.png" data-alt="The CDJ-2000NXS track list showing the key and the BPM of every track together, such as Cm 148.0.">Browse</button>
-            <button type="button" aria-pressed="false" data-src="img/screens/preview.png" data-alt="The CDJ-2000NXS track list with a small RGB waveform of each track where the disc icon was.">Preview</button>
+            <button type="button" aria-pressed="true" data-src="img/screens/ahead.png" data-note="The playhead a quarter in from the left, with the beats ahead counted above the waveform." data-alt="A CDJ-2000NXS screen with the playhead a quarter in from the left and beat counts of 4, 8 and 16 above the waveform.">Playhead</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/bpm.png" data-note="The BPM to two decimals, at the top right." data-alt="A CDJ-2000NXS screen with the BPM shown to two decimals: 147.66.">BPM</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/hero.png" data-note="THEME BLACK: the grey backgrounds turned pure black." data-alt="A CDJ-2000NXS screen on the BLACK theme, the grey backgrounds turned pure black.">Black</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/theme-light.png" data-note="THEME LIGHT: a white screen with black text, the colours kept." data-alt="A CDJ-2000NXS screen on the LIGHT theme: a white screen with black text, the colours kept.">Light</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/browse.png" data-note="The track list with the key and the BPM of every track." data-alt="The CDJ-2000NXS track list showing the key and the BPM of every track together, such as Cm 148.0.">Browse</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/preview.png" data-note="The track list with a small waveform of each track where the disc icon was." data-alt="The CDJ-2000NXS track list with a small RGB waveform of each track where the disc icon was.">Preview</button>
           </div>
+          <p class="note" aria-live="polite">The playhead a quarter in from the left, with the beats ahead counted above the waveform.</p>
         </figure>
         <div>
           <span class="label">Screen</span>
@@ -270,7 +291,6 @@
           <ul class="points">
             <li><h4>Left playhead and beat numbers</h4> The playhead sits a quarter in from the left, and numbers count the beats ahead, so the next phrase is easy to see coming.</li>
             <li><h4>BPM to two decimals</h4> 101.25 where the deck used to show 101.3.</li>
-            <li><h4>Phase meter and stacked waveform</h4> Your beats and the master's scroll as two rulers, or the master's waveform runs above yours at the same zoom, so you see how far apart the beats are.</li>
             <li><h4>Black and light themes</h4> BLACK for a dark booth, LIGHT for daylight and outdoor stages.</li>
             <li><h4>Key and BPM in browse</h4> Sorted by BPM or KEY, every track shows both, such as <code>Cm 148.0</code>.</li>
             <li><h4>Waveforms in the browse list</h4> Each track shows a small waveform where the disc icon was, in the colours of WAVE COLOR, also in the lists of a linked player.</li>

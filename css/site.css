@@ -302,6 +302,8 @@ h3 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; font-
   transition: color .15s, border-color .15s, box-shadow .15s;
 }
 .keys button:hover { color: var(--text); }
+/* what the screen above shows, for the key that is lit */
+.screen .note { max-width: 480px; min-height: 3.2em; margin: 12px 0 0; font-size: 14px; line-height: 1.6; color: var(--muted); }
 .keys .pause { margin-left: 8px; }
 .keys .pause[aria-pressed="true"] { color: var(--amber); border-color: rgba(248, 144, 48, .5); background: #0c0d0f; box-shadow: none; }
 .keys button[aria-pressed="true"] {
