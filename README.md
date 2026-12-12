@@ -38,7 +38,7 @@ grep -rl 'anabolicdjs.github.io' . --exclude-dir=.git \
 | `index.html` | the one page |
 | `css/site.css` | all styling |
 | `js/site.js` | the moving waveform and wave lines in the hero, the segment displays, reveals, the screen switches and the header link of the product in view |
-| `img/` | the logo and mark from `infinite-firmware/docs/brand`, favicons and manifest icons, the social card `og.png` |
+| `img/` | the logo and mark from `infinity-firmware/docs/brand`, favicons and manifest icons, the social card `og.png` |
 | `img/hyperlink-dark.svg` | the HyperLink wordmark, in the letterforms of the Infinity logo |
 | `img/hyperlink-box.svg` | the HyperLink box, drawn; the booth at the top of the HyperLink section is inline in `index.html` |
 | `site.webmanifest` | name, icons and theme colour for browsers and home screens |

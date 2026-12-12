@@ -1,4 +1,4 @@
-/* Infinite and Relink: a dark booth, one blue, thin rules. */
+/* Infinity and HyperLink: a dark booth, one blue, thin rules. */
 
 :root {
   --bg: #050506;
@@ -324,7 +324,7 @@ h3 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; font-
 .specs .label { display: block; margin-top: 10px; }
 .specs.stack { grid-template-columns: 1fr; }
 
-/* drawn panels in the Relink cards: an analysed waveform, the folders in the deck's browse list */
+/* drawn panels in the HyperLink cards: an analysed waveform, the folders in the deck's browse list */
 .scope, .folders { margin: 0; background: var(--bg-2); border: 1px solid var(--line-soft); border-radius: 12px; overflow: hidden; }
 .scope svg { width: 100%; height: auto; }
 .folders .label { display: block; padding: 16px 22px 12px; }
