@@ -292,8 +292,7 @@ h3 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; font-
 .compatibility dl { margin: 20px 0; }
 .compatibility dt { padding-top: 12px; border-top: 1px solid var(--line-soft); font-weight: 650; }
 .compatibility dd { margin: 4px 0 12px; color: var(--muted); }
-.compatibility .compat-note { color: var(--muted); font-size: 15px; }
-.compatibility a, #hyperlink .intro a { color: inherit; text-underline-offset: .2em; }
+#hyperlink .intro a { color: inherit; text-underline-offset: .2em; }
 
 .booth .flow { stroke-dasharray: 3 21; animation: flow 1.4s linear infinite; }
 @keyframes flow { to { stroke-dashoffset: -24; } }
