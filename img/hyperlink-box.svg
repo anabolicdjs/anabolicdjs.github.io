@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330">
-  <title>Relink</title>
+  <title>HyperLink</title>
   <defs>
     <linearGradient id="lid" gradientUnits="userSpaceOnUse" x1="223" y1="67" x2="263" y2="175">
       <stop stop-color="#34383f"/>
@@ -110,18 +110,21 @@
   <path d="M248 178V278" stroke="#7b838d" stroke-opacity=".24"/>
 
   <g transform="matrix(1 -.2 1 .5 110 104)">
-    <svg x="22.2" y="54" width="155.6" height="30" viewBox="-20 0 889 120" preserveAspectRatio="none" overflow="hidden">
+    <svg x="22.2" y="54" width="155.6" height="30" viewBox="-24 0 1380 120" preserveAspectRatio="none" overflow="hidden">
       <defs>
-        <clipPath id="relbox-leg"><rect x="0" y="60" width="144" height="60"/></clipPath>
+        <clipPath id="hyperlink-leg"><rect x="660" y="60" width="120" height="60"/></clipPath>
       </defs>
       <g fill="none" stroke="#d9dadc" stroke-width="18.72" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="8">
-        <path d="M12 108V12H84L108 36L84 60H12"/>
-        <path d="M48 54L120 126" clip-path="url(#relbox-leg)"/>
-        <path d="M270 12H174V108H270 M174 60H246"/>
-        <path d="M336 12V108H432"/>
-        <path d="M498 12V108"/>
-        <path d="M564 108V12L660 108V12"/>
-        <path d="M726 12V108 M726 60H774 M840 -6L774 60L840 126"/>
+        <path transform="translate(12 0)" d="M0 12V108 M0 60H96 M96 12V108"/>
+        <path transform="translate(174 0)" d="M0 12L48 60L96 12 M48 60V108"/>
+        <path transform="translate(336 0)" d="M0 108V12H72L96 36L72 60H0"/>
+        <path transform="translate(498 0)" d="M96 12H0V108H96 M0 60H72"/>
+        <path transform="translate(660 0)" d="M0 108V12H72L96 36L72 60H0"/>
+        <path transform="translate(822 0)" d="M0 12V108H96"/>
+        <path transform="translate(984 0)" d="M0 12V108"/>
+        <path transform="translate(1050 0)" d="M0 108V12L96 108V12"/>
+        <path transform="translate(1212 0)" d="M0 12V108 M0 60H48 M114 -6L48 60L114 126"/>
+        <path d="M696 54L765 123" clip-path="url(#hyperlink-leg)"/>
       </g>
     </svg>
   </g>

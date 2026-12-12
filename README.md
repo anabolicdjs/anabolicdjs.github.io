@@ -1,7 +1,7 @@
 # site
 
-The website for Infinite, custom firmware for the CDJ-2000NXS, and Relink, a small box that
-brings streaming to every CDJ on the LINK network. For now a coming soon page with the features
+The website for Infinity, custom firmware for the CDJ-2000NXS, and HyperLink, software that brings streaming and
+Bluetooth audio to classic CDJs over LINK. For now a coming soon page with the features
 of both.
 
 Plain static HTML, CSS and JavaScript: no build step, no framework, no fonts or scripts from
@@ -39,8 +39,8 @@ grep -rl 'anabolicdjs.github.io' . --exclude-dir=.git \
 | `css/site.css` | all styling |
 | `js/site.js` | the moving waveform and wave lines in the hero, the segment displays, reveals, the screen switches and the header link of the product in view |
 | `img/` | the logo and mark from `infinite-firmware/docs/brand`, favicons and manifest icons, the social card `og.png` |
-| `img/relink-dark.svg` | the Relink wordmark, in the letterforms of the Infinite logo |
-| `img/relink-box.svg` | the Relink box, drawn; the booth at the top of the Relink section is inline in `index.html` |
+| `img/hyperlink-dark.svg` | the HyperLink wordmark, in the letterforms of the Infinity logo |
+| `img/hyperlink-box.svg` | the HyperLink box, drawn; the booth at the top of the HyperLink section is inline in `index.html` |
 | `site.webmanifest` | name, icons and theme colour for browsers and home screens |
 | `img/screens/` | deck screens from the emulator |
 | `tools/cachebust.py` | run by the deploy: adds `?v=<hash>` to every css, js and image link, so a change shows without a hard refresh |
@@ -53,7 +53,7 @@ and shows everything at once.
 ## Search and sharing
 
 The title, description, Open Graph and Twitter card tags and the JSON-LD (`WebSite`, a
-`SoftwareApplication` for Infinite and a `Product` for Relink) are in the head of
+`SoftwareApplication` for Infinity and a `SoftwareApplication` for HyperLink) are in the head of
 `index.html`. Keep them in step with the features
 and keep the page free of anything that reads as official or endorsed by Pioneer DJ or
 AlphaTheta. The social card `img/og.png` (1200 by 630) is rendered from `img/og-source.html`:
@@ -66,7 +66,7 @@ pngquant --quality=80-95 --force --ext .png img/og.png
 
 ## Screenshots
 
-Every screen in `img/screens/` is a real screenshot from the emulator running an Infinite
+Every screen in `img/screens/` is a real screenshot from the emulator running an Infinity
 build (`harness/` in the firmware repository), 480 by 255 pixels. On wide
 windows the page shows them at exactly 1x (the spotlights) or 2x (the hero) with
 `image-rendering: pixelated`, so they stay crisp; on narrow ones they scale smoothly. They are

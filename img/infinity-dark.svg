@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1026" height="225" viewBox="-24 -18 1026 225">
-  <title>Infinite</title>
+  <title>Infinity</title>
   <defs>
     <clipPath id="inf-caps"><rect x="-24" y="0" width="1026" height="120"/></clipPath>
     <clipPath id="inf-loop"><rect x="238.64" y="151" width="338.72" height="52"/></clipPath>
@@ -19,7 +19,7 @@
   <g clip-path="url(#inf-caps)" fill="none" stroke-width="18.72" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="8">
     <path stroke="#f4f4f4" d="M12 12V108 M76 108V12L172 108V12"/>
     <path stroke="#f89030" d="M248 108V12H344 M248 60H320 M408 12V108 M472 108V12L568 108V12"/>
-    <path stroke="#f4f4f4" d="M638 12V108 M702 12H798 M750 12V108 M966 12H870V108H966 M870 60H942"/>
+    <path stroke="#f4f4f4" d="M638 12V108 M702 12H798 M750 12V108 M870 12L918 60L966 12 M918 60V108"/>
   </g>
   <g fill="none" stroke-width="5" stroke-linecap="butt">
     <use href="#inf-wave" stroke="#2090b8"/>

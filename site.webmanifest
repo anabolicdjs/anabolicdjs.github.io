@@ -1,7 +1,7 @@
 {
   "name": "Anabolic DJs",
-  "short_name": "Infinite",
-  "description": "Custom firmware for the CDJ-2000NXS and streaming for every CDJ.",
+  "short_name": "Infinity",
+  "description": "Custom firmware for the CDJ-2000NXS and streaming and Bluetooth for classic CDJs.",
   "start_url": "./",
   "display": "browser",
   "background_color": "#050506",
