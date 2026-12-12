@@ -128,11 +128,11 @@ code, kbd {
 .hero-head { text-align: center; }
 /* the two products side by side, in the hero and under the band */
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
-.hero h1 { margin: 0; font: inherit; }
+.hero h1 { margin: 0; font: inherit; align-items: start; }
 .hero h1 a { display: block; color: inherit; text-decoration: none; border-radius: 8px; }
-.hero h1 img { width: min(500px, 100%); height: auto; margin-inline: auto; transition: filter .2s; }
-/* RELINK is the shorter word: same letter size as INFINITE */
-.hero h1 a + a img { width: calc(min(500px, 100%) * .889); }
+.hero h1 img { width: min(500px, calc(100% * 1026 / 1380)); height: auto; margin-inline: auto; transition: filter .2s; }
+/* Both SVGs have the same height. Size them in proportion to their widths. */
+.hero h1 a + a img { width: min(calc(500px * 1380 / 1026), 100%); }
 .hero h1 a:hover img { filter: drop-shadow(0 0 18px rgba(63, 182, 227, .35)); }
 /* who the two products are for, in plain words */
 .about { max-width: 60ch; margin: 40px auto 0; color: var(--muted); font-size: 18px; text-wrap: pretty; }
@@ -258,8 +258,8 @@ h3 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; font-
 .intro { margin: 18px 0 0; max-width: 62ch; color: var(--muted); font-size: 18px; }
 
 /* a product opens with its wordmark and a number; a rule and a glow mark the second */
-.product .mark { width: min(360px, 80%); height: auto; margin-bottom: 36px; }
-.product + .product .mark { width: calc(min(360px, 80%) * .889); }
+.product .mark { width: min(360px, calc(80% * 1026 / 1380)); height: auto; margin-bottom: 36px; }
+.product + .product .mark { width: min(calc(360px * 1380 / 1026), 80%); }
 .kicker .label b { margin-right: 8px; font-family: var(--mono); color: var(--text); }
 .product + .product {
   margin-top: 136px; padding-top: 112px; border-top: 1px solid var(--line-soft);
@@ -378,8 +378,8 @@ footer p { margin: 0; color: var(--label); font-size: 13.5px; }
   .hero { padding-top: 56px; }
   .duo { grid-template-columns: minmax(0, 1fr); }
   .hero h1 { display: grid; gap: 40px; }
-  .hero h1 img { width: min(420px, 92%); }
-  .hero h1 a + a img { width: calc(min(420px, 92%) * .889); }
+  .hero h1 img { width: min(calc(420px * 1026 / 1380), calc(92% * 1026 / 1380)); }
+  .hero h1 a + a img { width: min(420px, 92%); }
   .shots { margin-top: 56px; gap: 48px; }
   .lead { font-size: 11.5px; letter-spacing: .18em; }
   .hero::before { top: 420px; width: 760px; }
