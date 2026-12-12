@@ -288,9 +288,23 @@ h3 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; font-
 /* the booth: the box wired to two decks, data running down the LINK cables */
 .booth { margin: 0; width: 520px; }
 .booth svg { width: 100%; height: auto; }
+.compatibility { max-width: 760px; }
+.compatibility dl { margin: 20px 0; }
+.compatibility dt { padding-top: 12px; border-top: 1px solid var(--line-soft); font-weight: 650; }
+.compatibility dd { margin: 4px 0 12px; color: var(--muted); }
+.compatibility .compat-note { color: var(--muted); font-size: 15px; }
+.compatibility a, #hyperlink .intro a { color: inherit; text-underline-offset: .2em; }
+
 .booth .flow { stroke-dasharray: 3 21; animation: flow 1.4s linear infinite; }
 @keyframes flow { to { stroke-dashoffset: -24; } }
-.paused .booth .flow { animation-play-state: paused; }
+.paused .compatibility { max-width: 760px; }
+.compatibility dl { margin: 20px 0; }
+.compatibility dt { padding-top: 12px; border-top: 1px solid var(--line-soft); font-weight: 650; }
+.compatibility dd { margin: 4px 0 12px; color: var(--muted); }
+.compatibility .compat-note { color: var(--muted); font-size: 15px; }
+.compatibility a, #hyperlink .intro a { color: inherit; text-underline-offset: .2em; }
+
+.booth .flow { animation-play-state: paused; }
 .points h4 { margin: 0 0 2px; font-size: 15.5px; font-weight: 650; color: var(--text); letter-spacing: 0; }
 
 /* the deck's own lit buttons, as a row of choices under a screen */
@@ -395,7 +409,14 @@ footer p { margin: 0; color: var(--label); font-size: 13.5px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .hero::before { animation: none; }
-  .booth .flow { display: none; }
+  .compatibility { max-width: 760px; }
+.compatibility dl { margin: 20px 0; }
+.compatibility dt { padding-top: 12px; border-top: 1px solid var(--line-soft); font-weight: 650; }
+.compatibility dd { margin: 4px 0 12px; color: var(--muted); }
+.compatibility .compat-note { color: var(--muted); font-size: 15px; }
+.compatibility a, #hyperlink .intro a { color: inherit; text-underline-offset: .2em; }
+
+.booth .flow { display: none; }
   * { transition: none !important; }
 }
 

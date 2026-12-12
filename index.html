@@ -514,7 +514,7 @@
     <img class="mark" src="img/hyperlink-dark.svg" alt="HyperLink" width="1380" height="225" loading="lazy">
     <div class="kicker"><span class="label"><b>02</b> Software for classic CDJs</span></div>
     <h2 id="hyperlink-title">Streaming and Bluetooth on your CDJ</h2>
-    <p class="intro">Run HyperLink on a laptop or a dedicated box connected to your LINK network. Search and load tracks from the CDJ, or pair your phone with a Bluetooth-capable host to play its audio through LINK. The CDJ-2000NXS is the first supported model.</p>
+    <p class="intro">Run HyperLink on a laptop or a dedicated box connected to your LINK network. Search and load tracks from the CDJ, or pair your phone with a Bluetooth-capable host to play its audio through LINK. HyperLink is designed for players that can browse and load tracks over Pro DJ Link. <a href="#hyperlink-compatibility">Check your model</a>.</p>
 
     <div class="spots">
       <div class="spot solo">
@@ -597,7 +597,26 @@
         </article>
       </div>
 
-      <article class="spot" aria-labelledby="u-box">
+      <article class="compatibility" id="hyperlink-compatibility" aria-labelledby="u-compatibility">
+        <h3 id="u-compatibility">Which players can use HyperLink?</h3>
+        <p>HyperLink uses the same network connection your player uses to load tracks from another player or from rekordbox over LAN.</p>
+        <dl>
+          <dt>Tested</dt>
+          <dd><strong>CDJ-2000NXS</strong> with stock 1.44 in the emulator. Network playback also tested on two real CDJ-2000NXS players running Infinity.</dd>
+          <dt>Expected to work · classic</dt>
+          <dd>CDJ-900, CDJ-2000, CDJ-900NXS, CDJ-2000NXS2 and CDJ-TOUR1. These players can load tracks over Pro DJ Link and are awaiting HyperLink hardware tests.</dd>
+          <dt>Expected to work · newer</dt>
+          <dd>CDJ-3000, CDJ-3000X and CDJ-1500X. They can load music over LINK, and their HyperLink playback and metadata still need hardware testing.</dd>
+          <dt>XDJ candidates</dt>
+          <dd>XDJ-700, XDJ-1000 and XDJ-1000MK2 can load tracks over LINK. All-in-one systems need separate validation because LINK features and connections vary by model.</dd>
+          <dt>Requires Pro DJ Link</dt>
+          <dd>The CDJ-350, CDJ-400, CDJ-850 and CDJ-1000 series lack Pro DJ Link track loading.</dd>
+        </dl>
+        <p class="compat-note">Bluetooth audio comes from the phone paired to the HyperLink box and reaches the player over LINK. Live playback was tested with simulated phone audio on the emulated CDJ-2000NXS. Phone pairing and playback on real players are still to be verified.</p>
+        <p class="compat-note">Player references: <a href="https://pioneer-support.zendesk.com/hc/en-us/articles/19369400240153-What-is-the-Pro-DJ-Link-function-And-what-link-functions-are-there">Pro DJ Link on classic players</a> and <a href="https://www.pioneerdj.com/en/landing/comparison/dj-player/">Pioneer DJ and AlphaTheta player comparison</a>.</p>
+      </article>
+
+
         <div class="specs" role="list" aria-label="The box">
           <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="5">5</span></div><span class="label">cm</span></div>
           <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="2">2</span></div><span class="label">LINK ports</span></div>
