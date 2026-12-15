@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="225" viewBox="-24 -18 1380 225">
+  <title>HyperLink</title>
+  <defs>
+    <clipPath id="hyperlink-caps"><rect x="-24" y="0" width="1380" height="120"/></clipPath>
+    <clipPath id="hyperlink-leg"><rect x="660" y="60" width="120" height="60"/></clipPath>
+    <path id="hyperlink-half" d="
+      M81 174.5v5 M93 174.5v5 M105 174.5v5 M117 174.5v5 M129 174.5v5 M141 173.5v7
+      M153 172v10 M165 170.5v13 M177 170v14 M189 170.5v13 M201 172v10 M213 173.5v7
+      M225 174v6 M237 173v8 M249 171v12 M261 167v20 M273 164.5v25 M285 163.5v27
+      M297 165v24 M309 168.5v17 M321 172v10 M333 173v8 M345 171v12 M357 166v22
+      M369 160v34 M381 156.5v41 M393 156v42 M405 160v34 M417 166v22 M429 171v12
+      M441 172v10 M453 169.5v15 M465 163v28 M477 157v40"/>
+  </defs>
+  <g clip-path="url(#hyperlink-caps)" fill="none" stroke="#f4f4f4" stroke-width="18.72" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="8">
+    <path transform="translate(12 0)" d="M0 12V108 M0 60H96 M96 12V108"/>
+    <path transform="translate(174 0)" d="M0 12L48 60L96 12 M48 60V108"/>
+    <path transform="translate(336 0)" d="M0 108V12H72L96 36L72 60H0"/>
+    <path transform="translate(498 0)" d="M96 12H0V108H96 M0 60H72"/>
+    <path transform="translate(660 0)" d="M0 108V12H72L96 36L72 60H0"/>
+    <path transform="translate(822 0)" d="M0 12V108H96"/>
+    <path transform="translate(984 0)" d="M0 12V108"/>
+    <path transform="translate(1050 0)" d="M0 108V12L96 108V12"/>
+    <path transform="translate(1212 0)" d="M0 12V108 M0 60H48 M114 -6L48 60L114 126"/>
+    <path d="M696 54L765 123" clip-path="url(#hyperlink-leg)"/>
+  </g>
+  <g fill="none" stroke="#2090b8" stroke-width="5" stroke-linecap="butt" transform="translate(-24 0) scale(1.411043 1)">
+    <use href="#hyperlink-half"/>
+    <path d="M489 153.5v47"/>
+    <use href="#hyperlink-half" transform="translate(978 0) scale(-1 1)"/>
+  </g>
+</svg>

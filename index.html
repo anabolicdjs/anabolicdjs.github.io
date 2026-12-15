@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CDJ-2000NXS custom firmware, and your own music and Bluetooth on classic CDJs | Infinity and HyperLink</title>
+<meta name="description" content="Infinity brings stems, phrases, RGB waveforms and FLAC up to 24 bit to the CDJ-2000NXS. HyperLink brings your own music and Bluetooth audio to classic CDJs over LINK. Coming soon.">
+<meta name="theme-color" content="#050506">
+<meta name="color-scheme" content="dark">
+
+<!-- The site's address: here, in og:url, og:image, twitter:image, the JSON-LD, robots.txt and sitemap.xml (see README) -->
+<link rel="canonical" href="https://anabolicdjs.github.io/">
+<meta property="og:url" content="https://anabolicdjs.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anabolic DJs">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="Infinity and HyperLink: custom firmware for the CDJ-2000NXS, your own music and Bluetooth on classic CDJs">
+<meta property="og:description" content="Stems, phrases, RGB waveforms and FLAC on the CDJ-2000NXS. Your own music and Bluetooth audio on classic CDJs over LINK. Coming soon.">
+<meta property="og:image" content="https://anabolicdjs.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Infinity logo over a CDJ-2000NXS screen with an RGB waveform, next to the HyperLink logo over a small black box with two LINK ports and a blue light.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Infinity and HyperLink: custom firmware for the CDJ-2000NXS, your own music and Bluetooth on classic CDJs">
+<meta name="twitter:description" content="Stems, phrases, RGB waveforms and FLAC on the CDJ-2000NXS. Your own music and Bluetooth audio on classic CDJs over LINK. Coming soon.">
+<meta name="twitter:image" content="https://anabolicdjs.github.io/img/og.png">
+<meta name="twitter:image:alt" content="The Infinity logo over a CDJ-2000NXS screen with an RGB waveform, next to the HyperLink logo over a small black box with two LINK ports and a blue light.">
+
+<link rel="icon" href="img/infinity-mark-dark.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="img/infinity-dark.svg" as="image" type="image/svg+xml">
+<link rel="preload" href="img/hyperlink-dark.svg" as="image" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://anabolicdjs.github.io/#website",
+      "url": "https://anabolicdjs.github.io/",
+      "name": "Anabolic DJs",
+      "alternateName": "Infinity and HyperLink",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://anabolicdjs.github.io/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://anabolicdjs.github.io/#org",
+      "name": "Anabolic DJs",
+      "slogan": "Old decks, on gear.",
+      "url": "https://anabolicdjs.github.io/",
+      "logo": "https://anabolicdjs.github.io/img/icon-512.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://anabolicdjs.github.io/#infinity",
+      "url": "https://anabolicdjs.github.io/#infinity",
+      "name": "Infinity",
+      "description": "Custom firmware for the CDJ-2000NXS with stems on the needle strip, rekordbox phrases and hot cue colours, RGB and 3BAND waveforms, FLAC up to 24 bit, exFAT sticks, beat jump, loop mode and gated hot cues. Coming soon.",
+      "image": "https://anabolicdjs.github.io/img/og.png",
+      "screenshot": "https://anabolicdjs.github.io/img/screens/hero.png",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Pioneer CDJ-2000NXS firmware 1.44",
+      "license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "author": { "@id": "https://anabolicdjs.github.io/#org" },
+      "isPartOf": { "@id": "https://anabolicdjs.github.io/#website" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://anabolicdjs.github.io/#hyperlink",
+      "url": "https://anabolicdjs.github.io/#hyperlink",
+      "name": "HyperLink",
+      "description": "Software that brings your own music and Bluetooth audio to classic CDJs over LINK. Run it on a laptop or a dedicated box and search from the deck. Coming soon.",
+      "image": "https://anabolicdjs.github.io/img/og.png",
+      "applicationCategory": "MultimediaApplication",
+      "brand": { "@id": "https://anabolicdjs.github.io/#org" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Anabolic DJs, back to the top">
+      <img src="img/infinity-mark-dark.svg" alt="" width="28" height="28">
+      <span class="name">Anabolic DJs</span>
+      <span class="tag">Old decks, on gear.</span>
+    </a>
+    <nav aria-label="Products">
+      <ul>
+        <li><a href="#infinity">Infinity</a></li>
+        <li><a href="#hyperlink">HyperLink</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="hero" id="top">
+  <div class="wrap hero-head">
+    <h1 class="duo">
+      <a href="#infinity"><img src="img/infinity-dark.svg" alt="Infinity" width="1026" height="225" fetchpriority="high"><span class="sr-only">: </span><span class="lead">Custom firmware for the <span class="nowrap">CDJ-2000NXS</span></span></a>
+      <a href="#hyperlink"><img src="img/hyperlink-dark.svg" alt="HyperLink" width="1380" height="225" fetchpriority="high"><span class="sr-only">: </span><span class="lead">Your music and Bluetooth on classic CDJs</span></a>
+    </h1>
+    <p class="about">Two projects for DJs who play on Pioneer CDJs. Infinity is new firmware for the <span class="nowrap">CDJ-2000NXS</span> with features from the newest players. HyperLink brings your own music and Bluetooth audio to <a href="#hyperlink-compatibility">all</a> CDJs with Pro DJ Link. Run it on a laptop or a small dedicated box.</p>
+    <p class="soon" data-seg="COMING SOON">Coming soon</p>
+  </div>
+
+  <div class="band">
+    <canvas class="lines" id="lines" aria-hidden="true"></canvas>
+    <canvas id="wave" aria-hidden="true"></canvas>
+    <div class="band-keys keys" role="group" aria-label="Colour of the animated waveform">
+      <button type="button" aria-pressed="false" data-mode="0">Blue</button>
+      <button type="button" aria-pressed="true" data-mode="1">RGB</button>
+      <button type="button" aria-pressed="false" data-mode="2">3Band</button>
+      <button type="button" aria-pressed="false" id="pause" class="pause" aria-label="Pause the animations">Pause</button>
+    </div>
+  </div>
+
+  <div class="wrap duo shots">
+    <figure class="screen">
+      <div class="bezel"><div class="glass">
+        <img src="img/screens/hero.png" width="480" height="255" alt="A CDJ-2000NXS screen running Infinity: No Go Zone by Pegassi playing with an RGB waveform across the full width, the playhead a quarter in from the left, beat numbers above the waveform and the phrases in colour under it and under the overview, on the black theme.">
+      </div></div>
+      <figcaption>
+        <p>Custom firmware that brings your CDJ-2000NXS up to CDJ-3000X standards.</p>
+        <a href="#features">Meet Infinity</a>
+      </figcaption>
+    </figure>
+    <figure class="unit">
+      <img src="img/hyperlink-box.svg" width="560" height="330" alt="HyperLink: a small black metal box with two LINK ports and a blue status light on the front, USB-C power and a card slot on the side, and HYPERLINK on its lid.">
+      <figcaption>
+        <p>A little box that brings Wi-Fi, Bluetooth and your music library to your CDJs.</p>
+        <a href="#hyperlink">Meet HyperLink</a>
+      </figcaption>
+    </figure>
+  </div>
+</div>
+
+<section id="infinity" class="product" aria-labelledby="infinity-title">
+  <div class="wrap">
+    <img class="mark" src="img/infinity-dark.svg" alt="Infinity" width="1026" height="225" loading="lazy">
+    <div class="kicker"><span class="label"><b>01</b> Firmware for the CDJ-2000NXS</span></div>
+    <h2 id="infinity-title">Unleash your CDJ-2000NXS</h2>
+    <p class="intro"><a href="#features">More than twenty features</a> to modernise your 14 year old hardware to CDJ-3000X level.</p>
+    <ol class="steps">
+      <li><span class="label">Install</span><p>Put the update on a USB stick and install it like an update from Pioneer.</p></li>
+      <li><span class="label">Switch on</span><p>Enable/disable new features in the UTILITY menu.</p></li>
+      <li><span class="label">Go back</span><p>A restore update puts Pioneer's firmware back whenever you want.</p></li>
+    </ol>
+
+    <div class="spots">
+
+      <article class="spot" aria-labelledby="g-stems">
+        <figure class="screen">
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/stems.png" width="480" height="255" loading="lazy" decoding="async" alt="The stems panel open above the waveform on a CDJ-2000NXS: drums and harmony at 100 percent, the vocals down to 0.">
+          </div></div>
+        </figure>
+        <div>
+          <span class="label">Stems</span>
+          <h3 id="g-stems">Take the vocals out, right on the deck</h3>
+          <p>Touch the right end of the needle strip and it turns into three faders for drums, harmony and vocals. Drop the vocals for an instrumental, or keep only the vocals for an acapella over the other deck.</p>
+          <p>The stems are made with <a href="https://overcue.gg/" rel="noopener">OverCue Desktop</a>, which puts them on your stick.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-wave">
+        <figure class="screen" data-switch>
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/wave-rgb.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the waveform in RGB: bass in red, highs in blue.">
+          </div></div>
+          <div class="keys" role="group" aria-label="Waveform colour">
+            <button type="button" aria-pressed="false" data-src="img/screens/wave-blue.png" data-note="The deck&#x27;s own blue waveform, as stock." data-alt="A CDJ-2000NXS screen with the deck's own blue waveform.">Blue</button>
+            <button type="button" aria-pressed="true" data-src="img/screens/wave-rgb.png" data-note="RGB: red where the bass is, green for the middle, blue for the highs." data-alt="A CDJ-2000NXS screen with the waveform in RGB: bass in red, highs in blue.">RGB</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/wave-3band.png" data-note="3BAND: the low band in blue, the middle in amber, the highs in white, layered." data-alt="A CDJ-2000NXS screen with the waveform in 3BAND: the low band in blue, the middle in amber, the highs in white.">3Band</button>
+          </div>
+          <p class="note" aria-live="polite">RGB: red where the bass is, green for the middle, blue for the highs.</p>
+        </figure>
+        <div>
+          <span class="label">Waveforms</span>
+          <h3 id="g-wave">See the kick, the vocal and the hats in colour</h3>
+          <p>RGB colours the waveform by its sound, with bass in red, the middle in green and the highs in blue. 3BAND layers the low, middle and high bands in blue, amber and white. The big waveform, the overview and the browse list follow.</p>
+          <p>The colours come from the analysis rekordbox already exports to your stick. A track you load from another player over LINK gets them too, a few seconds after it loads.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-phase">
+        <figure class="screen" data-switch>
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/stacked.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with PHASE METER TYPE 3: the master's waveform in a band above this deck's own waveform, both in RGB.">
+          </div></div>
+          <div class="keys" role="group" aria-label="Phase meter">
+            <button type="button" aria-pressed="false" data-src="img/screens/phase-stock.png" data-note="TYPE 1, as stock: two rows of four boxes, a box for each beat of the bar. They tell you which beat each deck is on, not how far apart the beats are." data-alt="A CDJ-2000NXS screen with the deck's own phase meter: two rows of four boxes under the waveform.">Stock</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/phase.png" data-note="TYPE 2: the master's beats in orange on top, yours in blue below, both scrolling under the fixed line. When the ticks line up, the beats are in phase." data-alt="A CDJ-2000NXS screen with PHASE METER TYPE 2: the master's beats in orange on top and this deck's in blue below, scrolling under a fixed line.">Type 2</button>
+            <button type="button" aria-pressed="true" data-src="img/screens/stacked.png" data-note="TYPE 3: the master's waveform in a band right above yours, at the same zoom. When its kicks sit over your kicks, the beats are in phase." data-alt="A CDJ-2000NXS screen with PHASE METER TYPE 3: the master's waveform in a band above this deck's own waveform, both in RGB.">Type 3</button>
+          </div>
+          <p class="note" aria-live="polite">TYPE 3: the master's waveform in a band right above yours, at the same zoom. When its kicks sit over your kicks, the beats are in phase.</p>
+        </figure>
+        <div>
+          <span class="label">Phase meter</span>
+          <h3 id="g-phase">See how far apart the beats are</h3>
+          <p>The deck's own phase meter only shows which beat of the bar each deck is on. UTILITY &gt; PHASE METER gives you two more ways to see the master's beats against yours, so you can tell by how much you are early or late.</p>
+          <p>TYPE 2 shows both decks' beats as rulers. TYPE 3 shows the master's whole waveform above yours, in the colours of WAVE COLOR. The master can be any linked player with a rekordbox track on USB or SD.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-rb">
+        <figure class="screen" data-switch>
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/phrases.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the track's phrases in colour under the waveform and in the bar under the overview.">
+          </div></div>
+          <div class="keys" role="group" aria-label="rekordbox analysis">
+            <button type="button" aria-pressed="true" data-src="img/screens/phrases.png" data-note="Each phrase of the track in its own colour, under the waveform and under the overview." data-alt="A CDJ-2000NXS screen with the track's phrases in colour under the waveform and in the bar under the overview.">Phrases</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/cues.png" data-note="Hot cue A in the colour and with the name DROP it got in rekordbox." data-alt="A CDJ-2000NXS screen with hot cue A in the pink and with the name DROP it was given in rekordbox.">Hot cues</button>
+          </div>
+          <p class="note" aria-live="polite">Each phrase of the track in its own colour, under the waveform and under the overview.</p>
+        </figure>
+        <div>
+          <span class="label">rekordbox</span>
+          <h3 id="g-rb">Phrases and all your hot cues</h3>
+          <ul class="points">
+            <li><h4>Phrases</h4> Intro, verse, chorus, breakdown and outro in colour under the waveform and in the bar under the overview, so you see the drop coming.</li>
+            <li><h4>Hot cue colours and names</h4> Your hot cues take the colour and the name you gave them in rekordbox.</li>
+            <li><h4>All eight hot cues</h4> Hold REC MODE and press a pad to switch the pads to A to C, D to F or G and H.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-flac">
+        <div class="specs" role="list" aria-label="FLAC formats">
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="16">16</span></div><span class="label">bit</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="24">24</span></div><span class="label">bit</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="44.1">44.1</span></div><span class="label">kHz</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="48">48</span></div><span class="label">kHz</span></div>
+        </div>
+        <div>
+          <span class="label">Formats</span>
+          <h3 id="g-flac">Play your FLAC files, up to 24 bit</h3>
+          <p>FLAC tracks load and play like any other, with their waveform, beat grid, cues and loops, from USB or SD. Export from rekordbox as usual; nothing needs converting.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-sticks">
+        <div class="specs" role="list" aria-label="Sticks the deck plays">
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="EXFAT">exFAT</span></div><span class="label">file system</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="FAT32">FAT32</span></div><span class="label">file system</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="GPT">GPT</span></div><span class="label">partition table</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="MBR">MBR</span></div><span class="label">partition table</span></div>
+        </div>
+        <div>
+          <span class="label">USB and SD</span>
+          <h3 id="g-sticks">Plug in any stick</h3>
+          <p>exFAT and GPT, the formats every new stick, SD card and computer uses, now just work. Your library, folders, MY SETTINGS and linked players, all of it. No more reformatting your new 256 GB stick.</p>
+          <p>Updates still install from a FAT32 stick with MBR.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-perf">
+        <figure class="screen">
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/jump.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the beat jump size, JUMP 4, shown next to TRACK.">
+          </div></div>
+        </figure>
+        <div>
+          <span class="label">Performance</span>
+          <h3 id="g-perf">Jump, loop and cue in time</h3>
+          <ul class="points">
+            <li><h4>Beat jump</h4> SEARCH or TRACK jumps 1, 2, 4, 8 or 16 beats along the beat grid, playing or paused, and the track stays in time.</li>
+            <li><h4>Loop mode</h4> One press on LOOP MODE makes a four-beat loop. Each press after that halves it, and a long hold makes eight beats.</li>
+            <li><h4>Gated hot cues</h4> In pause, a hot cue plays only while you hold its pad, like a sampler.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-screen">
+        <figure class="screen" data-switch>
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/ahead.png" width="480" height="255" loading="lazy" decoding="async" alt="A CDJ-2000NXS screen with the playhead a quarter in from the left and beat counts of 4, 8 and 16 above the waveform.">
+          </div></div>
+          <div class="keys" role="group" aria-label="Screen view">
+            <button type="button" aria-pressed="true" data-src="img/screens/ahead.png" data-note="The playhead a quarter in from the left, with the beats ahead counted above the waveform." data-alt="A CDJ-2000NXS screen with the playhead a quarter in from the left and beat counts of 4, 8 and 16 above the waveform.">Playhead</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/bpm.png" data-note="The BPM to two decimals, at the top right." data-alt="A CDJ-2000NXS screen with the BPM shown to two decimals: 147.66.">BPM</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/hero.png" data-note="THEME BLACK: the grey backgrounds turned pure black." data-alt="A CDJ-2000NXS screen on the BLACK theme, the grey backgrounds turned pure black.">Black</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/theme-light.png" data-note="THEME LIGHT: a white screen with black text, the colours kept." data-alt="A CDJ-2000NXS screen on the LIGHT theme: a white screen with black text, the colours kept.">Light</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/browse.png" data-note="The track list with the key and the BPM of every track." data-alt="The CDJ-2000NXS track list showing the key and the BPM of every track together, such as Cm 148.0.">Browse</button>
+            <button type="button" aria-pressed="false" data-src="img/screens/preview.png" data-note="The track list with a small waveform of each track where the disc icon was." data-alt="The CDJ-2000NXS track list with a small RGB waveform of each track where the disc icon was.">Preview</button>
+          </div>
+          <p class="note" aria-live="polite">The playhead a quarter in from the left, with the beats ahead counted above the waveform.</p>
+        </figure>
+        <div>
+          <span class="label">Screen</span>
+          <h3 id="g-screen">A clearer screen and browse list</h3>
+          <ul class="points">
+            <li><h4>Left playhead and beat numbers</h4> The playhead sits a quarter in from the left, and numbers count the beats ahead, so the next phrase is easy to see coming.</li>
+            <li><h4>BPM to two decimals</h4> 101.25 where the deck used to show 101.3.</li>
+            <li><h4>Black and light themes</h4> BLACK for a dark booth, LIGHT for daylight and outdoor stages.</li>
+            <li><h4>Key and BPM in browse</h4> Sorted by BPM or KEY, every track shows both, such as <code>Cm 148.0</code>.</li>
+            <li><h4>Waveforms in the browse list</h4> Each track shows a small waveform where the disc icon was, in the colours of WAVE COLOR, also in the lists of a linked player.</li>
+          </ul>
+          <p>You can also build it with a waveform across the full width of the screen, and switch error popups such as USB ERROR off.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="g-keep">
+        <figure class="screen">
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/utility.png" width="480" height="255" loading="lazy" decoding="async" alt="The end of the UTILITY menu of a CDJ-2000NXS: PHASE METER at TYPE 2, WAVE COLOR at RGB, and PHRASES, CUE COLORS, HOT CUE BANKS and PREVIEW WAVEFORM ON.">
+          </div></div>
+        </figure>
+        <div>
+          <span class="label">Settings</span>
+          <h3 id="g-keep">Your settings travel with your stick</h3>
+          <p>Your choices are saved on your USB stick, or the SD card when there is no stick, so a deck running Infinity picks them up when you plug in.</p>
+        </div>
+      </article>
+
+      <article class="spot solo">
+        <figure class="screen">
+          <div class="bezel"><div class="glass">
+            <img src="img/screens/start.png" width="480" height="255" loading="lazy" decoding="async" alt="The start screen of a CDJ-2000NXS running Infinity: under the rekordbox logo the word INFINITY, with FIN in amber, in the middle of a small blue waveform.">
+          </div></div>
+        </figure>
+      </article>
+
+
+      <div class="spot trio">
+        <article aria-labelledby="g-rescue">
+          <span class="label">Recovery</span>
+          <h3 id="g-rescue">Pioneer's rescue stays put</h3>
+          <p>Infinity never touches the boot code or Pioneer's emergency updater. Power cut mid-update? Hold USB and RELOOP/EXIT at power-on and install again.</p>
+        </article>
+        <article aria-labelledby="g-updates">
+          <span class="label">Updates</span>
+          <h3 id="g-updates">Updates run Pioneer's code</h3>
+          <p>None of Infinity runs while the deck updates, so going back to stock always goes through. Panel and drive firmware stay Pioneer's, byte for byte.</p>
+        </article>
+        <article aria-labelledby="g-checked">
+          <span class="label">Checked</span>
+          <h3 id="g-checked">Every build checked against stock</h3>
+          <p>Before a build goes out, everything an update can't repair is checked against Pioneer's, byte for byte. Your settings are saved twice with a checksum, so a pulled stick never loses them.</p>
+        </article>
+      </div>
+
+    </div>
+
+    <div class="featurelist" id="features">
+      <div class="kicker"><span class="label">Features</span></div>
+      <h3>Every feature</h3>
+      <div class="groups">
+        <div>
+          <span class="label">Playback</span>
+          <ul>
+            <li>Stems: kill the drums, harmony or vocals live</li>
+            <li>FLAC up to 24 bit / 48 kHz</li>
+            <li>exFAT and GPT support on USB and SD</li>
+            <li>Your settings travel with your stick</li>
+          </ul>
+        </div>
+        <div>
+          <span class="label">rekordbox</span>
+          <ul>
+            <li>RGB and 3BAND waveforms, also from linked players</li>
+            <li>Phrase colours, see the drop coming</li>
+            <li>Hot cue colours and names</li>
+            <li>All 8 hot cues</li>
+          </ul>
+        </div>
+        <div>
+          <span class="label">Performance</span>
+          <ul>
+            <li>Beat jump, 1 to 16 beats</li>
+            <li>One-press auto loops</li>
+            <li>Gated hot cues, sampler style</li>
+          </ul>
+        </div>
+        <div>
+          <span class="label">Display</span>
+          <ul>
+            <li>Phase meter that shows how far off you are</li>
+            <li>Master waveform stacked on yours</li>
+            <li>Left playhead</li>
+            <li>Beat counter above the waveform</li>
+            <li>BPM to two decimals</li>
+            <li>Black and Light themes</li>
+            <li>Key and BPM side by side in browse</li>
+            <li>Waveform previews in your track list</li>
+            <li>No more error popups</li>
+            <li>Full width waveform</li>
+          </ul>
+        </div>
+        <div>
+          <span class="label">Safety</span>
+          <ul>
+            <li>Pioneer's boot code and emergency updater untouched</li>
+            <li>No Infinity code runs during an update</li>
+            <li>Every build checked against stock</li>
+            <li>Settings that survive a pulled stick</li>
+            <li>Back to stock firmware any time</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="setlist" id="settings">
+      <div class="kicker"><span class="label">Settings</span></div>
+      <h3>Every setting</h3>
+      <p class="intro">MENU, UTILITY, at the end of the list. Every row starts at stock.</p>
+      <table>
+        <thead class="sr-only"><tr><th scope="col">Setting</th><th scope="col">Choices</th><th scope="col">What it does</th></tr></thead>
+        <tbody>
+          <tr class="group"><th colspan="3" scope="rowgroup"><span class="label">rekordbox</span></th></tr>
+          <tr>
+            <th scope="row">WAVE COLOR</th>
+            <td><div class="keys" role="group" aria-label="WAVE COLOR"><button type="button" aria-pressed="false" data-v="0" data-stock>BLUE</button><button type="button" aria-pressed="true" data-v="1">RGB</button><button type="button" aria-pressed="false" data-v="2">3BAND</button></div></td>
+            <td class="what"><p data-v="0"><b>BLUE</b> The deck&#x27;s own blue waveforms.</p><p data-v="1" class="on"><b>RGB</b> Coloured by the sound: bass red, the middle green, the highs blue. From the next track you load.</p><p data-v="2"><b>3BAND</b> The low, middle and high bands stacked in blue, amber and white. From the next track you load.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">PHRASES</th>
+            <td><div class="keys" role="group" aria-label="PHRASES"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> No phrases, as stock.</p><p data-v="1" class="on"><b>ON</b> Intro, verse, chorus, breakdown and outro in colour under the waveform and in the bar under the overview. From the next track you load.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">CUE COLORS</th>
+            <td><div class="keys" role="group" aria-label="CUE COLORS"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> Hot cue markers in stock&#x27;s green.</p><p data-v="1" class="on"><b>ON</b> Hot cues take the colour and the name you gave them in rekordbox.</p></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr class="group"><th colspan="3" scope="rowgroup"><span class="label">Performance</span></th></tr>
+          <tr>
+            <th scope="row">HOT CUE BANKS</th>
+            <td><div class="keys" role="group" aria-label="HOT CUE BANKS"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> Three hot cues, A to C, as stock.</p><p data-v="1" class="on"><b>ON</b> Hold REC MODE and press pad A, B or C to put A to C, D to F or G and H on the pads. The bank shows at the top left.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">SEARCH BEAT JUMP</th>
+            <td><div class="keys" role="group" aria-label="SEARCH BEAT JUMP"><button type="button" aria-pressed="false" data-v="0" data-stock>DEFAULT</button><button type="button" aria-pressed="false" data-v="1">1 BEAT</button><button type="button" aria-pressed="false" data-v="2">2 BEATS</button><button type="button" aria-pressed="true" data-v="3">4 BEATS</button><button type="button" aria-pressed="false" data-v="4">8 BEATS</button><button type="button" aria-pressed="false" data-v="5">16 BEATS</button></div></td>
+            <td class="what"><p data-v="0"><b>DEFAULT</b> SEARCH scrubs through the track, as stock.</p><p data-v="1"><b>1 BEAT</b> The jump keys move the playhead 1 beat back or forward along the beat grid, playing or paused, and repeat while held.</p><p data-v="2"><b>2 BEATS</b> The jump keys move the playhead 2 beats back or forward along the beat grid, playing or paused, and repeat while held.</p><p data-v="3" class="on"><b>4 BEATS</b> The jump keys move the playhead 4 beats back or forward along the beat grid, playing or paused, and repeat while held.</p><p data-v="4"><b>8 BEATS</b> The jump keys move the playhead 8 beats back or forward along the beat grid, playing or paused, and repeat while held.</p><p data-v="5"><b>16 BEATS</b> The jump keys move the playhead 16 beats back or forward along the beat grid, playing or paused, and repeat while held.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">BEAT JUMP BUTTONS</th>
+            <td><div class="keys" role="group" aria-label="BEAT JUMP BUTTONS"><button type="button" aria-pressed="false" data-v="0" data-stock>SEARCH</button><button type="button" aria-pressed="true" data-v="1">TRACK SEARCH</button></div></td>
+            <td class="what"><p data-v="0"><b>SEARCH</b> The SEARCH keys under the jog wheel jump.</p><p data-v="1" class="on"><b>TRACK SEARCH</b> The TRACK SEARCH keys jump, and SEARCH scrubs as stock.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">BEAT JUMP SNAP</th>
+            <td><div class="keys" role="group" aria-label="BEAT JUMP SNAP"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> A jump keeps the playhead as far into the beat as it was.</p><p data-v="1" class="on"><b>ON</b> A jump lands on the beat itself.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">LOOP MODE</th>
+            <td><div class="keys" role="group" aria-label="LOOP MODE"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> LOOP MODE as stock.</p><p data-v="1" class="on"><b>ON</b> One press makes a four-beat loop, each next press halves the loop that plays, and a long hold makes eight beats.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">GATED HOTCUES</th>
+            <td><div class="keys" role="group" aria-label="GATED HOTCUES"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> Hot cues as stock.</p><p data-v="1" class="on"><b>ON</b> In pause or at the cue point, a hot cue plays only while you hold its pad. PLAY during the hold keeps it playing.</p></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr class="group"><th colspan="3" scope="rowgroup"><span class="label">Screen</span></th></tr>
+          <tr>
+            <th scope="row">LEFT PLAYHEAD</th>
+            <td><div class="keys" role="group" aria-label="LEFT PLAYHEAD"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> The playhead in the middle, as stock.</p><p data-v="1" class="on"><b>ON</b> The playhead a quarter in from the left, so more of what is coming is on screen.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">BEAT NUMBERS</th>
+            <td><div class="keys" role="group" aria-label="BEAT NUMBERS"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> No ruler, as stock.</p><p data-v="1" class="on"><b>ON</b> A ruler above the waveform counts the beats ahead: 4, 8, 16 and on.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">PHASE METER</th>
+            <td><div class="keys" role="group" aria-label="PHASE METER"><button type="button" aria-pressed="false" data-v="0" data-stock>TYPE 1</button><button type="button" aria-pressed="false" data-v="1">TYPE 2</button><button type="button" aria-pressed="true" data-v="2">TYPE 3</button></div></td>
+            <td class="what"><p data-v="0"><b>TYPE 1</b> Stock&#x27;s four boxes per bar.</p><p data-v="1"><b>TYPE 2</b> Your beats and the master&#x27;s scroll as two rulers under a fixed line, so you see how far apart they are.</p><p data-v="2" class="on"><b>TYPE 3</b> The master&#x27;s waveform above yours, at the same zoom and in step with it, so its kick sits over yours when you are in phase.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">THEME</th>
+            <td><div class="keys" role="group" aria-label="THEME"><button type="button" aria-pressed="false" data-v="0" data-stock>STOCK</button><button type="button" aria-pressed="true" data-v="1">BLACK</button><button type="button" aria-pressed="false" data-v="2">LIGHT</button></div></td>
+            <td class="what"><p data-v="0"><b>STOCK</b> The screen as it comes.</p><p data-v="1" class="on"><b>BLACK</b> The dark greys turn pure black, for a dark booth.</p><p data-v="2"><b>LIGHT</b> A white screen with black text, the colours kept, for daylight and outdoor stages.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">PREVIEW WAVEFORM</th>
+            <td><div class="keys" role="group" aria-label="PREVIEW WAVEFORM"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> The disc icon in front of each track, as stock.</p><p data-v="1" class="on"><b>ON</b> A small waveform of each track in its place, in the colours of WAVE COLOR. Also in the lists of a linked player.</p></td>
+          </tr>
+          <tr>
+            <th scope="row">HIDE ERRORS</th>
+            <td><div class="keys" role="group" aria-label="HIDE ERRORS"><button type="button" aria-pressed="false" data-v="0" data-stock>OFF</button><button type="button" aria-pressed="true" data-v="1">ON</button></div></td>
+            <td class="what"><p data-v="0"><b>OFF</b> Every popup shows, as stock.</p><p data-v="1" class="on"><b>ON</b> Popups such as USB ERROR, CARD FULL and No LINKED Players found stay off the screen. Prompts that need you still show.</p></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="hyperlink" class="product" aria-labelledby="hyperlink-title">
+  <div class="wrap">
+    <img class="mark" src="img/hyperlink-dark.svg" alt="HyperLink" width="1380" height="225" loading="lazy">
+    <div class="kicker"><span class="label"><b>02</b> Software for classic CDJs</span></div>
+    <h2 id="hyperlink-title">Your music and Bluetooth on your CDJ</h2>
+    <p class="intro">Run HyperLink on a laptop or a dedicated box connected to your LINK network. Search and load tracks from the CDJ, or play music from your phone over Bluetooth. HyperLink is designed for players that can browse and load tracks over Pro DJ Link. <a href="#hyperlink-compatibility">Check your model</a>.</p>
+
+    <div class="spots">
+      <article class="spot" aria-labelledby="u-bluetooth">
+        <figure class="booth">
+          <svg viewBox="0 0 520 340" role="img" aria-label="Two CDJs and a mixer seen from above. Each CDJ is wired to the HyperLink box, and a phone connects to the box over Bluetooth."><defs><g id="cdj"><rect width="150" height="210" rx="8" fill="#0d0e10" stroke="#2a2d33"/><rect x="18" y="14" width="114" height="40" rx="2" fill="#06090b" stroke="#24272d"/><path d="M24 30.4v7.2M28.5 29.7v8.6M33 31v6M37.5 30.6v6.8M42 26.1v15.8M46.5 31v6M51 27v14M55.5 30.1v7.8M60 25.5v17M64.5 30.9v6.2M69 30.2v7.6M73.5 31.2v5.6M78 21.5v25M82.5 28.2v11.6M87 29.7v8.6M91.5 29.8v8.4M96 21.3v25.4M100.5 24.2v19.6M105 28v12M109.5 29.9v8.2M114 30.1v7.8M118.5 31.8v4.4M123 29.7v8.6" stroke="#2090b8" stroke-width="2"/><circle cx="80" cy="132" r="52" fill="#0a0b0d" stroke="#3a3e46" stroke-width="1.5"/><circle cx="80" cy="132" r="40" fill="none" stroke="#1d1f24"/><circle cx="80" cy="132" r="13" fill="#121316" stroke="#2a2d33"/><circle cx="16" cy="170" r="7" fill="none" stroke="#3a3e46"/><circle cx="16" cy="192" r="7" fill="none" stroke="#3a3e46"/><path d="M141 90v90" stroke="#030304" stroke-width="3"/><rect x="135" y="128" width="12" height="6" rx="1" fill="#2a2d33"/></g><filter id="booth-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter></defs><use href="#cdj" x="20" y="120"/><use href="#cdj" x="350" y="120"/><g transform="translate(200 120)"><rect width="120" height="210" rx="8" fill="#0d0e10" stroke="#2a2d33"/><g fill="#121316" stroke="#3a3e46"><circle cx="21" cy="22" r="6"/><circle cx="21" cy="44" r="6"/><circle cx="21" cy="66" r="6"/><circle cx="21" cy="88" r="6"/><circle cx="47" cy="22" r="6"/><circle cx="47" cy="44" r="6"/><circle cx="47" cy="66" r="6"/><circle cx="47" cy="88" r="6"/><circle cx="73" cy="22" r="6"/><circle cx="73" cy="44" r="6"/><circle cx="73" cy="66" r="6"/><circle cx="73" cy="88" r="6"/><circle cx="99" cy="22" r="6"/><circle cx="99" cy="44" r="6"/><circle cx="99" cy="66" r="6"/><circle cx="99" cy="88" r="6"/></g><path d="M21 112v56M47 112v56M73 112v56M99 112v56M36 190h48" stroke="#030304" stroke-width="3"/><g fill="#2a2d33"><rect x="15" y="120" width="12" height="6" rx="1"/><rect x="41" y="116" width="12" height="6" rx="1"/><rect x="67" y="150" width="12" height="6" rx="1"/><rect x="93" y="124" width="12" height="6" rx="1"/><rect x="56" y="185" width="8" height="13" rx="1"/></g></g><path d="M240 72v14q0 8-8 8H108q-8 0-8 8v18M280 72v14q0 8 8 8h134q8 0 8 8v18" fill="none" stroke="#2090b8" stroke-opacity=".2" stroke-width="7"/><path d="M240 72v14q0 8-8 8H108q-8 0-8 8v18M280 72v14q0 8 8 8h134q8 0 8 8v18" fill="none" stroke="#2090b8" stroke-width="2"/><path class="flow" d="M240 72v14q0 8-8 8H108q-8 0-8 8v18M280 72v14q0 8 8 8h134q8 0 8 8v18" fill="none" stroke="#bdeeff" stroke-width="2" stroke-linecap="round"/><rect x="222" y="42" width="76" height="30" rx="4" fill="#121316" stroke="#3a3e46" stroke-width="1.5"/><circle cx="286" cy="51" r="5" fill="#3fb6e3" filter="url(#booth-glow)"/><circle cx="286" cy="51" r="2.6" fill="#bdeeff"/><rect x="336" y="34" width="26" height="46" rx="5" fill="#0b0c0e" stroke="#3a3e46" stroke-width="1.5"/><rect x="339.5" y="39" width="19" height="33" rx="2" fill="#0a1216"/><path d="M326.4 60.9a6 6 0 0 1 0-7.8M322.6 64.1a11 11 0 0 1 0-14.2M318.8 67.4a16 16 0 0 1 0-20.8" fill="none" stroke="#3fb6e3" stroke-opacity=".75" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </figure>
+        <div>
+          <span class="label">Bluetooth</span>
+          <h3 id="u-bluetooth">Play music from your phone on your CDJ</h3>
+          <p>Pair your phone with HyperLink and press play in your favourite music app. On the CDJ, open the Bluetooth playlist and load Live to bring the audio into your mix.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="u-search">
+        <div class="specs stack" role="list" aria-label="Search by">
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="ARTIST">Artist</span></div></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="TITLE">Title</span></div></div>
+        </div>
+        <div>
+          <span class="label">Search</span>
+          <h3 id="u-search">Search the music on the box from the deck</h3>
+          <p>Press LINK, open SEARCH and type with the browse knob. Results appear as you type. Load one and it plays like a track from a stick.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="u-analysis">
+        <figure class="scope">
+          <svg viewBox="0 0 480 132" role="img" aria-label="A blue waveform with a marker on every beat, in red at the start of each bar."><g fill="none" stroke-width="2"><path d="M4 58.6v14.8M8 58.8v14.5M12 60.9v10.2M16 48.3v35.3M20 53.5v24.9M24 58.4v15.1M28 58.6v14.9M32 52.2v27.7M36 56.7v18.6M40 59.7v12.5M44 62.2v7.6M48 47.1v37.8M52 55.1v21.8M56 58.7v14.7M60 57.3v17.4M64 52.8v26.4M68 58.4v15.2M72 60.4v11.1M76 59.2v13.7M80 46.0v40.1M84 54.7v22.7M88 57.7v16.5M92 56.1v19.8M96 51.6v28.8M100 56.8v18.5M104 62.1v7.8M108 59.5v13.1M112 45.5v41.1M116 55.5v20.9M120 56.0v20.1M124 58.6v14.9M128 51.2v29.6M132 59.8v12.4M136 61.7v8.5M140 59.9v12.2M144 26.0v80.0M148 41.8v48.4M152 48.9v34.2M156 49.2v33.5M160 39.1v53.8M164 45.4v41.2M168 54.9v22.2M172 57.1v17.8M176 26.0v80.0M180 42.5v46.9M184 48.2v35.5M188 44.0v44.0M192 38.4v55.1M196 52.4v27.2M200 55.4v21.2M204 55.8v20.4M208 26.0v80.0M212 38.7v54.5M216 48.5v35.0M220 42.9v46.2M224 38.8v54.4M228 47.2v37.5M232 55.8v20.5M236 51.7v28.6M240 26.0v80.0M244 43.0v45.9M248 48.0v35.9M252 48.1v35.8M256 36.0v59.9M260 51.7v28.5M264 56.8v18.5M268 54.3v23.4M272 26.0v80.0M276 36.0v60.0M280 49.8v32.4M284 46.6v38.8M288 39.4v53.2M292 48.6v34.9M296 54.4v23.1M300 50.9v30.1M304 26.0v80.0M308 42.2v47.6M312 49.8v32.4M316 44.6v42.9M320 40.6v50.7M324 49.3v33.4M328 54.8v22.5M332 58.2v15.7M336 26.0v80.0M340 37.4v57.1M344 43.6v44.8M348 47.4v37.3M352 33.6v64.8M356 49.8v32.4M360 50.4v31.2M364 53.8v24.5M368 26.0v80.0M372 42.7v46.6M376 42.0v48.0M380 44.4v43.3M384 34.9v62.1M388 49.6v32.8M392 56.7v18.7M396 58.5v14.9M400 26.0v80.0M404 37.8v56.5M408 45.0v42.0M412 48.1v35.7M416 38.4v55.2M420 51.5v29.0M424 50.1v31.8M428 55.2v21.5M432 26.0v80.0M436 41.7v48.5M440 43.5v45.0M444 43.1v45.7M448 36.1v59.7M452 52.1v27.9M456 50.6v30.7M460 53.1v25.8M464 26.0v80.0M468 39.7v52.5M472 48.2v35.5M476 45.2v41.7" stroke="#2090b8"/><path d="M4 63.1v5.8M8 63.3v5.4M12 64.0v4.0M16 59.2v13.5M20 60.5v10.9M24 63.4v5.2M28 62.7v6.6M32 62.0v8.0M36 61.6v8.8M40 63.5v5.0M44 64.9v2.2M48 60.5v11.0M52 62.4v7.1M56 63.3v5.5M60 62.1v7.8M64 60.6v10.8M68 62.9v6.3M72 64.1v3.7M76 62.7v6.6M80 57.6v16.9M84 62.3v7.4M88 63.6v4.9M92 62.4v7.1M96 60.9v10.3M100 61.8v8.3M104 64.7v2.5M108 63.6v4.9M112 58.6v14.8M116 61.8v8.5M120 62.7v6.7M124 63.4v5.2M128 59.6v12.8M132 64.0v4.1M136 64.8v2.5M140 64.1v3.9M144 51.2v29.6M148 55.7v20.6M152 59.0v14.0M156 59.9v12.2M160 57.0v18.0M164 56.9v18.2M168 60.9v10.2M172 62.8v6.4M176 49.7v32.7M180 54.8v22.4M184 60.1v11.8M188 58.4v15.2M192 57.9v16.2M196 60.6v10.8M200 61.7v8.5M204 62.2v7.6M208 50.9v30.1M212 53.6v24.7M216 60.6v10.9M220 55.8v20.5M224 57.4v17.3M228 57.2v17.6M232 61.2v9.6M236 60.3v11.4M240 54.0v24.1M244 55.1v21.7M248 58.4v15.1M252 58.0v15.9M256 55.9v20.3M260 60.0v12.1M264 63.0v6.0M268 60.7v10.5M272 52.6v26.9M276 56.4v19.2M280 60.6v10.8M284 60.3v11.3M288 56.6v18.8M292 60.7v10.7M296 60.7v10.6M300 59.8v12.4M304 50.1v31.8M308 59.2v13.7M312 58.5v15.0M316 55.9v20.3M320 55.7v20.7M324 58.9v14.2M328 60.6v10.8M332 63.0v6.1M336 47.6v36.8M340 54.0v24.0M344 55.6v20.7M348 58.2v15.5M352 51.3v29.4M356 58.9v14.2M360 59.9v12.3M364 61.6v8.7M368 49.9v32.1M372 56.5v19.0M376 55.1v21.9M380 58.3v15.5M384 53.7v24.6M388 58.7v14.7M392 62.0v8.0M396 63.0v6.0M400 53.0v26.1M404 55.3v21.4M408 56.3v19.5M412 61.0v10.1M416 54.5v22.9M420 61.5v9.1M424 59.4v13.1M428 61.1v9.9M432 49.5v33.1M436 57.1v17.8M440 55.6v20.8M444 57.8v16.3M448 55.7v20.5M452 60.7v10.6M456 59.1v13.8M460 59.9v12.1M464 53.4v25.1M468 57.2v17.6M472 59.6v12.9M476 58.1v15.8" stroke="#bdeeff" stroke-opacity=".7"/><path d="M48 12v6M48 114v6M80 12v6M80 114v6M112 12v6M112 114v6M176 12v6M176 114v6M208 12v6M208 114v6M240 12v6M240 114v6M304 12v6M304 114v6M336 12v6M336 114v6M368 12v6M368 114v6M432 12v6M432 114v6M464 12v6M464 114v6" stroke="#f4f4f4" stroke-opacity=".75"/><path d="M16 8v10M16 114v10M144 8v10M144 114v10M272 8v10M272 114v10M400 8v10M400 114v10" stroke="#ff4a3d"/></g></svg>
+        </figure>
+        <div>
+          <span class="label">Analysis</span>
+          <h3 id="u-analysis">A waveform and beat grid for every track</h3>
+          <p>The box analyses each track as it comes in: waveform, BPM and beat grid. Sync and quantize work without preparing it in rekordbox.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="u-cloud">
+        <div class="folders">
+          <span class="label">Playlist</span>
+          <ul aria-label="Folders under PLAYLIST">
+            <li>Dropbox</li>
+            <li>Google Drive</li>
+            <li>OneDrive</li>
+            <li>S3</li>
+            <li>WebDAV</li>
+            <li>NAS</li>
+          </ul>
+        </div>
+        <div>
+          <span class="label">Cloud</span>
+          <h3 id="u-cloud">Your Dropbox as a playlist</h3>
+          <p>Dropbox, Google Drive, OneDrive, S3, WebDAV or your NAS show up as folders under PLAYLIST, in your own folder structure.</p>
+        </div>
+      </article>
+
+      <article class="spot" aria-labelledby="u-formats">
+        <div class="specs" role="list" aria-label="File formats">
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="MP3">MP3</span></div></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="WAV">WAV</span></div></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="AIFF">AIFF</span></div></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="FLAC">FLAC</span></div></div>
+        </div>
+        <div>
+          <span class="label">Formats</span>
+          <h3 id="u-formats">Every file plays</h3>
+          <p>MP3, WAV and AIFF go to the deck as they are. FLAC, AAC and files at 48 kHz become a 44.1 kHz WAV as they load, which every CDJ plays.</p>
+        </div>
+      </article>
+
+      <div class="spot trio">
+        <article aria-labelledby="u-offline">
+          <span class="label">Offline</span>
+          <h3 id="u-offline">Loaded once, kept for the gig</h3>
+          <p>Every track you load from the cloud stays on the card in the box. Next time it loads at once, with or without internet. You set the space, and what you played longest ago goes first.</p>
+        </article>
+        <article aria-labelledby="u-decks">
+          <span class="label">Decks</span>
+          <h3 id="u-decks">Stock firmware, nothing to install</h3>
+          <p>Nothing changes on the decks: they keep Pioneer's firmware. Two decks plug straight into the box, more go through your switch.</p>
+        </article>
+        <article aria-labelledby="u-setup">
+          <span class="label">Setup</span>
+          <h3 id="u-setup">Set up from your phone</h3>
+          <p>The box has its own page for wifi, your sources and a live view of what the decks ask for. Join the venue's wifi or your phone's hotspot. You need no laptop and no rekordbox.</p>
+        </article>
+      </div>
+
+      <article class="compatibility" id="hyperlink-compatibility" aria-labelledby="u-compatibility">
+        <h3 id="u-compatibility">Which players can use HyperLink?</h3>
+        <p>CDJ-900, CDJ-2000, CDJ-900NXS, CDJ-2000NXS, CDJ-2000NXS2, CDJ-TOUR1, CDJ-3000, CDJ-3000X, CDJ-1500X, XDJ-700, XDJ-1000 and XDJ-1000MK2.</p>
+      </article>
+
+      <article class="spot" aria-labelledby="u-box">
+        <div class="specs" role="list" aria-label="The box">
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="5">5</span></div><span class="label">cm</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="2">2</span></div><span class="label">LINK ports</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="6">6</span></div><span class="label">Wi-Fi</span></div>
+          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="USB-C">USB-C</span></div><span class="label">power</span></div>
+        </div>
+        <div>
+          <span class="label">Hardware</span>
+          <h3 id="u-box">Smaller than a pack of cards</h3>
+          <p>A 5 cm aluminium box with two LINK ports, <span class="nowrap">Wi-Fi 6</span>, Bluetooth and USB-C power. It runs off a phone charger or a power bank.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<p class="dedication">A love letter to the CDJs I grew up with.</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/infinity-mark-dark.svg" alt="" width="32" height="32" loading="lazy">
+    <p>Infinity and HyperLink are independent projects, not made, endorsed or supported by Pioneer DJ or AlphaTheta. Pioneer DJ, CDJ, rekordbox, Dropbox, Google Drive and OneDrive are trademarks of their owners.</p>
+  </div>
+</footer>
+</body>
+</html>

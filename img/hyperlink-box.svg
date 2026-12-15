@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330">
+  <title>HyperLink</title>
+  <defs>
+    <linearGradient id="lid" gradientUnits="userSpaceOnUse" x1="223" y1="67" x2="263" y2="175">
+      <stop stop-color="#34383f"/>
+      <stop offset=".48" stop-color="#24272d"/>
+      <stop offset="1" stop-color="#181a1e"/>
+    </linearGradient>
+    <linearGradient id="front" gradientUnits="userSpaceOnUse" x2="0" y2="106">
+      <stop stop-color="#292c32"/>
+      <stop offset=".48" stop-color="#1c1e22"/>
+      <stop offset="1" stop-color="#121316"/>
+    </linearGradient>
+    <linearGradient id="side" gradientUnits="userSpaceOnUse" x2="138" y2="30">
+      <stop stop-color="#14161a"/>
+      <stop offset=".76" stop-color="#26292f"/>
+      <stop offset="1" stop-color="#33373e"/>
+    </linearGradient>
+    <linearGradient id="bevel" gradientUnits="userSpaceOnUse" x1="111" y1="105" x2="449" y2="132">
+      <stop stop-color="#494e55"/>
+      <stop offset=".4" stop-color="#777e86"/>
+      <stop offset=".48" stop-color="#626a73"/>
+      <stop offset="1" stop-color="#454b53"/>
+    </linearGradient>
+    <linearGradient id="socket" x2="0" y2="1">
+      <stop stop-color="#41464d"/>
+      <stop offset=".4" stop-color="#24272d"/>
+      <stop offset="1" stop-color="#17191d"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="0" y2="1">
+      <stop stop-color="#858b92"/>
+      <stop offset=".44" stop-color="#3b4148"/>
+      <stop offset="1" stop-color="#666e77"/>
+    </linearGradient>
+    <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="148" x2="181">
+      <stop stop-color="#2090b8"/>
+      <stop offset=".34" stop-color="#3fb6e3"/>
+      <stop offset=".6" stop-color="#bdeeff"/>
+      <stop offset="1" stop-color="#2090b8"/>
+    </linearGradient>
+    <radialGradient id="floor">
+      <stop stop-color="#2090b8" stop-opacity=".48"/>
+      <stop offset=".42" stop-color="#2090b8" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#2090b8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="reflection">
+      <stop stop-color="#3fb6e3" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#3fb6e3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-.2" y="-.6" width="1.4" height="2.2">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="glow" x="-.5" y="-3" width="2" height="7">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="288" cy="279" rx="211" ry="37" fill="url(#floor)"/>
+  <path d="M111 221L315 184L467 247L251 295Z" fill="#030405" opacity=".9" filter="url(#shadow)"/>
+
+  <g transform="matrix(1 .5 0 1 110 104)">
+    <path d="M11 101H32V108Q32 111 29 111H15Q11 111 11 108ZM111 101H132V108Q132 111 129 111H115Q111 111 111 108Z" fill="#0a0b0d" stroke="#262b31"/>
+  </g>
+  <g transform="matrix(1 -.2 0 1 248 173)">
+    <path d="M7 101H28V108Q28 111 25 111H10Q7 111 7 108ZM170 101H192V108Q192 111 189 111H173Q170 111 170 108Z" fill="#0a0b0d" stroke="#262b31"/>
+  </g>
+
+  <g transform="matrix(1 .5 0 1 110 104)">
+    <path d="M0 0H138V106H6Q0 106 0 100Z" fill="url(#side)"/>
+    <path d="M1 6V100Q1 105 6 105H138" fill="none" stroke="#6b7380" stroke-opacity=".33"/>
+    <rect x="14" y="39" width="110" height="33" rx="16.5" fill="#111317" stroke="#0a0b0d"/>
+    <path d="M23 68Q26 71 32 71H107Q118 71 121 62" fill="none" stroke="#535a64" stroke-opacity=".68"/>
+    <rect x="25" y="48" width="34" height="15" rx="7.5" fill="url(#metal)"/>
+    <rect x="26.4" y="49.4" width="31.2" height="12.2" rx="6.1" fill="#050607"/>
+    <path d="M32 55.5H52" stroke="#454a52" stroke-width="2" stroke-linecap="round"/>
+    <rect x="68" y="51" width="44" height="9" rx="1.4" fill="url(#metal)"/>
+    <rect x="69" y="52" width="42" height="6.5" rx=".7" fill="#050607"/>
+    <path d="M72 54H108" stroke="#282c32"/>
+    <path d="M35 80H31V83.5H35V87H31M39 80L42 87L45 80" fill="none" stroke="#a2aab4" stroke-width="1.2" stroke-linecap="square" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="matrix(1 -.2 0 1 248 173)">
+    <path d="M0 0H200V100Q200 106 194 106H0Z" fill="url(#front)"/>
+    <ellipse cx="165" cy="36" rx="34" ry="29" fill="url(#reflection)"/>
+    <path d="M1 105H193Q199 105 199 99V5" fill="none" stroke="#5b6470" stroke-opacity=".46"/>
+    <rect x="12" y="24" width="124" height="55" rx="3.5" fill="#0a0b0d" stroke="#474d56"/>
+    <rect x="15" y="27" width="118" height="49" rx="2" fill="#131519" stroke="#050506"/>
+    <path d="M19 30H72V73H19ZM76 30H129V73H76Z" fill="url(#socket)" stroke="#40464e"/>
+    <path d="M22 33H69V60H59V69H32V60H22ZM79 33H126V60H116V69H89V60H79Z" fill="#050608" stroke="#101216"/>
+    <path d="M24 35H67V42H24ZM81 35H124V42H81Z" fill="#1b1e22"/>
+    <path d="M23 59H32V67H59V59H68M80 59H89V67H116V59H125" fill="none" stroke="#2b3037"/>
+    <path d="M30 37V44M34.4 37V44M38.8 37V44M43.2 37V44M47.6 37V44M52 37V44M56.4 37V44M60.8 37V44M87 37V44M91.4 37V44M95.8 37V44M100.2 37V44M104.6 37V44M109 37V44M113.4 37V44M117.8 37V44" stroke="#b39a5e" stroke-width="1.2" opacity=".8"/>
+    <rect x="145" y="52" width="40" height="18" rx="9" fill="#101216" stroke="#3b4149"/>
+    <rect x="147.5" y="54.5" width="35" height="13" rx="6.5" fill="url(#metal)"/>
+    <rect x="149" y="56" width="32" height="10" rx="5" fill="#050607"/>
+    <path d="M154 61H176" stroke="#515862" stroke-width="2" stroke-linecap="round"/>
+    <path d="M149 38H181" stroke="#3fb6e3" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+    <path d="M148 38H182" stroke="#0a0b0d" stroke-width="4" stroke-linecap="round"/>
+    <path d="M149 37.6H181" stroke="url(#light)" stroke-width="1.8" stroke-linecap="round"/>
+    <g fill="none" stroke="#a4acb5" stroke-width="1.1" stroke-linecap="square" stroke-linejoin="round">
+      <path d="M23 85V91H29M34 85V91M39 91V85L45 91V85M50 85V91M56 85L53 88L56 91M50 88H53M64 87L66 85V91"/>
+      <path d="M80 85V91H86M91 85V91M96 91V85L102 91V85M107 85V91M113 85L110 88L113 91M107 88H110M120 85H124L125 86V87L120 91H125"/>
+    </g>
+  </g>
+
+  <path d="M110 104L310 64L448 133L248 173Z" fill="url(#lid)"/>
+  <path d="M110 104L248 173L448 133V138L248 178L110 109Z" fill="url(#bevel)"/>
+  <path d="M110 104L310 64L448 133L248 173Z" fill="none" stroke="#737b85" stroke-opacity=".52" stroke-linejoin="round"/>
+  <path d="M114 104L310 65M249 174L446 134" fill="none" stroke="#c0c8d1" stroke-opacity=".19"/>
+  <path d="M248 178V278" stroke="#7b838d" stroke-opacity=".24"/>
+
+  <g transform="matrix(1 -.2 1 .5 110 104)">
+    <svg x="22.2" y="54" width="155.6" height="30" viewBox="-24 0 1380 120" preserveAspectRatio="none" overflow="hidden">
+      <defs>
+        <clipPath id="hyperlink-leg"><rect x="660" y="60" width="120" height="60"/></clipPath>
+      </defs>
+      <g fill="none" stroke="#d9dadc" stroke-width="18.72" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="8">
+        <path transform="translate(12 0)" d="M0 12V108 M0 60H96 M96 12V108"/>
+        <path transform="translate(174 0)" d="M0 12L48 60L96 12 M48 60V108"/>
+        <path transform="translate(336 0)" d="M0 108V12H72L96 36L72 60H0"/>
+        <path transform="translate(498 0)" d="M96 12H0V108H96 M0 60H72"/>
+        <path transform="translate(660 0)" d="M0 108V12H72L96 36L72 60H0"/>
+        <path transform="translate(822 0)" d="M0 12V108H96"/>
+        <path transform="translate(984 0)" d="M0 12V108"/>
+        <path transform="translate(1050 0)" d="M0 108V12L96 108V12"/>
+        <path transform="translate(1212 0)" d="M0 12V108 M0 60H48 M114 -6L48 60L114 126"/>
+        <path d="M696 54L765 123" clip-path="url(#hyperlink-leg)"/>
+      </g>
+    </svg>
+  </g>
+</svg>
