@@ -73,20 +73,20 @@ windows the page shows them at exactly 1x (the spotlights) or 2x (the hero) with
 our own output; never put Pioneer firmware bytes or artwork here.
 
 The deck screens come from a copy of a stick with four tracks analysed by rekordbox (Antoon,
-Froukje, Pegassi and The Funkmoore Brothers), with stems for the WAV (made with a tool the firmware had then; OverCue Desktop makes them now)
-and hot cue A of No Go Zone given a colour and the name DROP.
+Froukje, Pegassi and The Funkmoore Brothers), with stems from OverCue Desktop and
+the hot cues given colours and names (DROP, BREAK, DROP 2).
 
 | File | Shows |
 |---|---|
 | `hero.png` | the full build with the wide waveform: RGB, PHRASES, CUE COLORS, LEFT PLAYHEAD, BEAT NUMBERS, THEME BLACK |
 | `theme-light.png` | the same screen on THEME LIGHT |
 | `wave-blue.png`, `wave-rgb.png`, `wave-3band.png` | WAVE COLOR |
-| `stems.png` | the stems panel with the vocals down |
-| `phrases.png`, `cues.png` | PHRASES and CUE COLORS |
+| `stems.png`, `stems-instrumental.png`, `stems-acapella.png` | the stems panel with all stems on, the vocal off and only the vocal, in RGB |
+| `phrases.png`, `cues.png`, `banks.png` | PHRASES, CUE COLORS, and HOT CUE BANKS with D to F on the pads |
 | `jump.png`, `ahead.png`, `bpm.png` | JUMP 4, LEFT PLAYHEAD with BEAT NUMBERS, the BPM to two decimals |
 | `phase-stock.png`, `phase.png`, `stacked.png` | PHASE METER TYPE 1, 2 and 3 on a second deck next to a tempo master playing No Go Zone, in RGB |
 | `browse.png`, `preview.png` | the track list with key and BPM, and with PREVIEW WAVEFORM in RGB |
-| `utility.png` | the end of UTILITY |
+| `utility.png` | Infinity's rows in UTILITY |
 | `start.png` | the start screen without a track |
 
 Shrink new ones before adding them (`brew install pngquant`):
