@@ -1,6 +1,6 @@
 # site
 
-The website for Infinity, custom firmware for the CDJ-2000NXS, and HyperLink, software that brings your own music and
+The website of AnabolicDJs, for Infinity, custom firmware for the CDJ-2000NXS, and HyperLink, software that brings your own music and
 Bluetooth audio to classic CDJs over LINK. For now a coming soon page with the features
 of both.
 
