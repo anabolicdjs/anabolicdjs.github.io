@@ -6,6 +6,7 @@ import html
 from pathlib import Path
 
 Y, N = True, False
+LINK = "with HyperLink"         # no player does it alone, the box on its LINK network does
 COLS = [("stock", "CDJ-2000NXS", "stock"), ("ours", "CDJ-2000NXS", "with Infinity"), ("nxs2", "CDJ-2000NXS2", "2016"),
         ("3000", "CDJ-3000", "2020"), ("3000x", "CDJ-3000X", "2025")]
 
@@ -41,6 +42,9 @@ ROWS = [
      [NXS2 + " (absent)", NXS2_HISTORY + " (absent)", C3000 + " (absent)", C3000_HISTORY + " (absent)", C3000X]),
     ("Master waveform stacked on yours", N, Y, N, Y, Y, [NXS2 + " (absent)", NXS2_HISTORY + " (absent)", C3000_NEWS, C3000_HISTORY]),
     ("Stems", N, Y, N, N, N, [NXS2 + " (absent)", C3000 + " (absent)", C3000X + " (absent)"]),
+    "Sources",
+    ("Cloud music with waveforms", LINK, LINK, LINK, Y, Y, [NXS2_HISTORY + " (absent)", C3000_HISTORY + " (CloudDirectPlay)", C3000X]),
+    ("Bluetooth from your phone", LINK, LINK, LINK, LINK, LINK, [NXS2 + " (absent)", C3000 + " (absent)", C3000X + " (absent)"]),
 ]
 
 
@@ -50,6 +54,8 @@ def cell(value, col):
     if value is Y or value is N:
         cls.append("yes" if value else "no")
         return '<td class="%s"%s><span>%s</span></td>' % (" ".join(cls), attr, "Yes" if value else "No")
+    if value == LINK:
+        cls.append("link")
     return "<td%s%s>%s</td>" % (' class="%s"' % " ".join(cls) if cls else "", attr, html.escape(value))
 
 
