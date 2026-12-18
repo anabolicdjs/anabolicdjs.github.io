@@ -44,6 +44,7 @@ grep -rl 'anabolicdjs.github.io' . --exclude-dir=.git \
 | `site.webmanifest` | name, icons and theme colour for browsers and home screens |
 | `img/screens/` | deck screens from the emulator |
 | `tools/cachebust.py` | run by the deploy: adds `?v=<hash>` to every css, js and image link, so a change shows without a hard refresh |
+| `tools/compare.py` | the compare table's rows with the source of every cell; run it after a change and it rewrites the table in `index.html` |
 
 The hero waveform is drawn in the browser from a made-up track, so it is no recording of
 anyone's music. Animations stop while the tab is hidden or the part is off screen, and the Pause key under

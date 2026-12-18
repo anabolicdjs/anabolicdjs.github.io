@@ -255,27 +255,12 @@
         </div>
       </article>
 
-      <article class="spot" aria-labelledby="g-flac">
-        <div class="specs" role="list" aria-label="FLAC formats">
-          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="16">16</span></div><span class="label">bit</span></div>
-          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="24">24</span></div><span class="label">bit</span></div>
-          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="44.1">44.1</span></div><span class="label">kHz</span></div>
-          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="48">48</span></div><span class="label">kHz</span></div>
-        </div>
+      <article class="spot duo" aria-label="Files and sticks">
         <div>
           <span class="label">Formats</span>
           <h3 id="g-flac">Play your FLAC files, up to 24 bit</h3>
           <p>FLAC tracks load and play like any other, with their waveform, beat grid, cues and loops, from USB or SD. Export from rekordbox as usual; nothing needs converting.</p>
           <p>24 bit WAVs that your deck refused to play often work now too.</p>
-        </div>
-      </article>
-
-      <article class="spot" aria-labelledby="g-sticks">
-        <div class="specs" role="list" aria-label="Sticks the deck plays">
-          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="EXFAT">exFAT</span></div><span class="label">file system</span></div>
-          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="FAT32">FAT32</span></div><span class="label">file system</span></div>
-          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="GPT">GPT</span></div><span class="label">partition table</span></div>
-          <div role="listitem"><div class="lcd"><span class="seg-text" data-seg="MBR">MBR</span></div><span class="label">partition table</span></div>
         </div>
         <div>
           <span class="label">USB and SD</span>
@@ -431,6 +416,38 @@
           </ul>
         </div>
       </div>
+    </div>
+
+    <div class="complist" id="compare">
+      <div class="kicker"><span class="label">Compare</span></div>
+      <h3>Next to the newer players</h3>
+      <p class="intro">What your CDJ-2000NXS does out of the box, what it does with Infinity, and what the players after it do.</p>
+      <div class="keys" role="group" aria-label="Compare with"><button type="button" aria-pressed="false" data-v="nxs2">NXS2</button><button type="button" aria-pressed="false" data-v="3000">3000</button><button type="button" aria-pressed="true" data-v="3000x">3000X</button></div>
+      <!-- compare -->
+      <table data-show="3000x">
+        <colgroup><col class="what"><col><col class="ours"><col data-c="nxs2"><col data-c="3000"><col data-c="3000x"></colgroup>
+        <thead><tr><td></td><th scope="col"><i>CDJ-</i>2000NXS<small>stock</small></th><th scope="col" class="ours"><i>CDJ-</i>2000NXS<small>with Infinity</small></th><th scope="col" data-c="nxs2"><i>CDJ-</i>2000NXS2<small>2016</small></th><th scope="col" data-c="3000"><i>CDJ-</i>3000<small>2020</small></th><th scope="col" data-c="3000x"><i>CDJ-</i>3000X<small>2025</small></th></tr></thead>
+        <tbody>
+          <tr class="group"><th scope="rowgroup"><span class="label">Files</span></th><td></td><td></td><td data-c="nxs2"></td><td data-c="3000"></td><td data-c="3000x"></td></tr>
+          <tr><th scope="row">FLAC</th><td class="no"><span>No</span></td><td class="ours yes"><span>Yes</span></td><td class="yes" data-c="nxs2"><span>Yes</span></td><td class="yes" data-c="3000"><span>Yes</span></td><td class="yes" data-c="3000x"><span>Yes</span></td></tr>
+          <tr><th scope="row">Apple Lossless</th><td class="no"><span>No</span></td><td class="ours no"><span>No</span></td><td class="yes" data-c="nxs2"><span>Yes</span></td><td class="yes" data-c="3000"><span>Yes</span></td><td class="yes" data-c="3000x"><span>Yes</span></td></tr>
+          <tr><th scope="row">88.2 and 96 kHz files</th><td class="no"><span>No</span></td><td class="ours no"><span>No</span></td><td class="yes" data-c="nxs2"><span>Yes</span></td><td class="yes" data-c="3000"><span>Yes</span></td><td class="yes" data-c="3000x"><span>Yes</span></td></tr>
+          <tr class="group"><th scope="rowgroup"><span class="label">USB and SD</span></th><td></td><td></td><td data-c="nxs2"></td><td data-c="3000"></td><td data-c="3000x"></td></tr>
+          <tr><th scope="row">exFAT</th><td class="no"><span>No</span></td><td class="ours yes"><span>Yes</span></td><td class="no" data-c="nxs2"><span>No</span></td><td class="yes" data-c="3000"><span>Yes</span></td><td class="yes" data-c="3000x"><span>Yes</span></td></tr>
+          <tr class="group"><th scope="rowgroup"><span class="label">Performance</span></th><td></td><td></td><td data-c="nxs2"></td><td data-c="3000"></td><td data-c="3000x"></td></tr>
+          <tr><th scope="row">Hot cues</th><td>3</td><td class="ours">8</td><td data-c="nxs2">8</td><td data-c="3000">8</td><td data-c="3000x">8</td></tr>
+          <tr><th scope="row">Hot cue colours</th><td class="no"><span>No</span></td><td class="ours yes"><span>Yes</span></td><td class="yes" data-c="nxs2"><span>Yes</span></td><td class="yes" data-c="3000"><span>Yes</span></td><td class="yes" data-c="3000x"><span>Yes</span></td></tr>
+          <tr><th scope="row">Beat jump</th><td class="no"><span>No</span></td><td class="ours">1 to 16 beats</td><td data-c="nxs2">1 to 16 beats</td><td data-c="3000">1/2 to 64 beats</td><td data-c="3000x">1/2 to 64 beats</td></tr>
+          <tr><th scope="row">Key sync and key shift</th><td class="no"><span>No</span></td><td class="ours no"><span>No</span></td><td class="no" data-c="nxs2"><span>No</span></td><td class="yes" data-c="3000"><span>Yes</span></td><td class="yes" data-c="3000x"><span>Yes</span></td></tr>
+          <tr class="group"><th scope="rowgroup"><span class="label">Display</span></th><td></td><td></td><td data-c="nxs2"></td><td data-c="3000"></td><td data-c="3000x"></td></tr>
+          <tr><th scope="row">Waveform colours</th><td>BLUE</td><td class="ours">BLUE, RGB, 3BAND</td><td data-c="nxs2">BLUE, RGB</td><td data-c="3000">BLUE, RGB, 3BAND</td><td data-c="3000x">BLUE, RGB, 3BAND</td></tr>
+          <tr><th scope="row">Phrases on the waveform</th><td class="no"><span>No</span></td><td class="ours yes"><span>Yes</span></td><td class="no" data-c="nxs2"><span>No</span></td><td class="no" data-c="3000"><span>No</span></td><td class="yes" data-c="3000x"><span>Yes</span></td></tr>
+          <tr><th scope="row">Master waveform stacked on yours</th><td class="no"><span>No</span></td><td class="ours yes"><span>Yes</span></td><td class="no" data-c="nxs2"><span>No</span></td><td class="yes" data-c="3000"><span>Yes</span></td><td class="yes" data-c="3000x"><span>Yes</span></td></tr>
+          <tr><th scope="row">Stems</th><td class="no"><span>No</span></td><td class="ours yes"><span>Yes</span></td><td class="no" data-c="nxs2"><span>No</span></td><td class="no" data-c="3000"><span>No</span></td><td class="no" data-c="3000x"><span>No</span></td></tr>
+        </tbody>
+      </table>
+      <!-- /compare -->
+      <p class="foot">The other players as their manuals and release notes describe them, December 2026.</p>
     </div>
 
     <div class="setlist" id="settings">

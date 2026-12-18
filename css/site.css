@@ -303,6 +303,7 @@ h3 { margin: 0; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; font-
 .spot.solo { grid-template-columns: max-content; justify-content: center; }
 /* three cards that are text only, side by side */
 .spot.trio { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; align-items: start; }
+.spot.duo, .spot.duo:nth-child(even) { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 .points { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 12px; color: var(--muted); }
 /* the booth: the box wired to two decks, data running down the LINK cables */
 .booth { margin: 0; width: 520px; }
@@ -392,7 +393,8 @@ footer p { margin: 0; color: var(--label); font-size: 13.5px; }
 /* ---------- small screens ---------- */
 
 @media (max-width: 980px) {
-  .spot, .spot:nth-child(even), .spot.solo, .spot.trio { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .spot, .spot:nth-child(even), .spot.solo, .spot.trio, .spot.duo { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .spot.duo { gap: 44px; }
   .spot.trio { gap: 44px; }
   .spot .screen, .specs, .scope, .folders, .booth { width: 100%; max-width: 640px; }
   .spot:nth-child(even) .screen, .spot:nth-child(even) .specs, .spot:nth-child(even) .scope, .spot:nth-child(even) .folders { order: 0; }
@@ -479,4 +481,44 @@ footer p { margin: 0; color: var(--label); font-size: 13.5px; }
   .setlist th[scope="row"] { padding: 18px 0 8px; white-space: normal; }
   .setlist td { padding: 0 0 6px; }
   .setlist .what { width: auto; padding-bottom: 16px; }
+}
+
+/* ---------- compare: stock, Infinity and the newer players, a row a feature ---------- */
+
+.complist { margin-top: 112px; }
+.complist h3 { font-size: clamp(26px, 3.2vw, 34px); }
+.complist .keys { display: none; }
+.complist table { width: 100%; margin-top: 36px; border-collapse: collapse; table-layout: fixed; }
+.complist col.what { width: 30%; }
+.complist thead th { padding: 0 12px 14px; font: 600 12.5px/1.4 var(--mono); letter-spacing: .06em; color: var(--label); text-align: center; vertical-align: bottom; }
+.complist thead th i { font-style: normal; }
+.complist thead th small { display: block; margin-top: 2px; font: inherit; font-weight: 400; color: #5d636d; }
+.complist thead th.ours { color: var(--text); }
+.complist tbody tr { border-top: 1px solid var(--line-soft); }
+.complist tr.group { border-top: 0; }
+.complist tr.group th { padding: 32px 0 10px; text-align: left; }
+.complist tr.group td::before { content: none; }
+.complist tr.group .label { color: var(--blue-hi); }
+.complist th[scope="row"] { padding: 13px 16px 13px 0; text-align: left; font-weight: 400; color: var(--text); }
+.complist td { padding: 13px 12px; text-align: center; font: 500 13.5px/1.4 var(--mono); color: var(--muted); }
+.complist td.no { color: #4a4f58; }
+.complist td.yes::before, .complist td.no::before { content: ""; display: inline-block; vertical-align: middle; }
+.complist td.yes::before { width: 9px; height: 9px; border-radius: 50%; background: var(--blue-hi); box-shadow: 0 0 10px var(--blue-glow); }
+.complist td.no::before { width: 10px; height: 1.5px; background: currentColor; }
+.complist td.yes span, .complist td.no span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.complist col.ours { background: rgba(32, 144, 184, .07); border-inline: 1px solid rgba(63, 182, 227, .22); }
+.complist td.ours, .complist thead th.ours { color: var(--text); }
+.complist td.ours.no { color: #4a4f58; }
+.complist thead th.ours { padding-top: 14px; }
+.complist .foot { margin: 18px 0 0; font-size: 14px; color: var(--label); }
+
+@media (max-width: 860px) {
+  .complist .keys { display: flex; margin-top: 24px; }
+  .complist col.what { width: 34%; }
+  .complist thead th i { display: none; }
+  .complist table { margin-top: 20px; }
+  .complist [data-c] { display: none; }
+  .complist table[data-show="nxs2"] [data-c="nxs2"], .complist table[data-show="3000"] [data-c="3000"], .complist table[data-show="3000x"] [data-c="3000x"] { display: table-cell; }
+  .complist col[data-c] { display: none; }
+  .complist td, .complist thead th { padding-inline: 6px; font-size: 12.5px; }
 }

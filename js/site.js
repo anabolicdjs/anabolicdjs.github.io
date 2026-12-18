@@ -550,3 +550,18 @@
     });
   });
 })();
+
+// ---------- compare: on a narrow screen one newer player at a time ----------
+(function () {
+  var list = document.querySelector('.complist');
+  if (!list) {
+    return;
+  }
+  var table = list.querySelector('table');
+  list.querySelectorAll('.keys button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      list.querySelectorAll('.keys button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      table.dataset.show = btn.dataset.v;
+    });
+  });
+})();
