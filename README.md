@@ -79,8 +79,9 @@ the hot cues given colours and names (DROP, BREAK, DROP 2).
 
 | File | Shows |
 |---|---|
-| `hero.png` | the full build with the wide waveform: RGB, PHRASES, CUE COLORS, LEFT PLAYHEAD, BEAT NUMBERS, THEME BLACK |
-| `theme-light.png` | the same screen on THEME LIGHT |
+| `hero.png` | the full build with the wide waveform: RGB, PHRASES, CUE COLORS, LEFT PLAYHEAD, BEAT NUMBERS |
+| `theme-night.png` | the same screen on THEME NIGHT |
+| `theme-day.png` | the same screen on THEME DAY |
 | `wave-blue.png`, `wave-rgb.png`, `wave-3band.png` | WAVE COLOR |
 | `stems.png`, `stems-instrumental.png`, `stems-acapella.png` | the stems panel with all stems on, the vocal off and only the vocal, in RGB |
 | `phrases.png`, `cues.png`, `banks.png` | PHRASES, CUE COLORS, and HOT CUE BANKS with D to F on the pads |
